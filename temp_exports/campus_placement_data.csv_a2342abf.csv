@@ -1,0 +1,501 @@
+student_id,gender,age,city_tier,ssc_percentage,ssc_board,hsc_percentage,hsc_board,hsc_stream,degree_percentage,degree_field,mba_percentage,specialization,internships_count,projects_count,certifications_count,technical_skills_score,soft_skills_score,aptitude_score,communication_score,work_experience_months,leadership_roles,extracurricular_activities,backlogs,placed,salary_lpa
+STU000001,Male,22,Tier 1,71.01,State,76.76,CBSE,Commerce,64.44,Engineering,0.0,,1,2,2,6.8,7.8,62.1,6.2,14,1,10,0,1,12.24
+STU000002,Female,22,Tier 2,58.46,CBSE,57.62,State,Science,68.24,Business,0.0,,1,1,2,4.6,4.8,58.7,7.2,5,1,4,0,1,10.09
+STU000003,Female,21,Tier 1,67.83,CBSE,65.67,State,Commerce,52.33,Engineering,0.0,,4,3,2,4.7,5.0,58.9,5.0,30,2,1,0,1,14.94
+STU000004,Female,21,Tier 2,80.4,CBSE,77.15,State,Science,56.55,Engineering,0.0,,2,3,3,6.8,7.6,35.0,8.3,31,0,5,0,1,15.49
+STU000005,Male,21,Tier 1,66.1,State,62.81,ICSE,Science,78.93,Engineering,0.0,,1,4,2,7.0,5.7,54.0,5.4,24,0,2,0,1,15.13
+STU000006,Male,22,Tier 1,71.26,State,67.53,State,Science,54.5,Engineering,0.0,,1,6,8,5.5,6.2,65.5,4.1,31,0,2,1,1,17.65
+STU000007,Male,23,Tier 2,51.92,State,55.72,ICSE,Science,45.0,Engineering,0.0,,2,2,0,4.3,5.0,34.4,5.4,27,0,0,6,0,0.0
+STU000008,Female,23,Tier 3,84.52,ICSE,77.08,State,Commerce,50.09,Business,50.77,Marketing & Finance,4,5,3,2.5,4.2,53.9,4.4,0,0,4,1,1,10.17
+STU000009,Female,21,Tier 2,81.37,CBSE,68.22,CBSE,Commerce,59.62,Engineering,66.15,Finance & HR,1,4,0,8.7,9.5,47.9,10.0,0,1,3,0,1,9.92
+STU000010,Female,21,Tier 1,94.13,CBSE,94.66,ICSE,Commerce,84.05,Other,63.27,Marketing & HR,0,1,2,7.1,7.4,35.7,6.3,0,0,3,0,1,11.72
+STU000011,Male,18,Tier 1,82.86,State,79.59,State,Science,70.79,Other,0.0,,2,0,1,8.4,7.9,86.6,8.6,0,1,3,4,0,0.0
+STU000012,Female,23,Tier 1,80.9,CBSE,77.06,CBSE,Science,72.03,Engineering,0.0,,1,3,0,5.4,5.5,65.7,6.2,20,0,5,1,1,16.27
+STU000013,Female,21,Tier 1,72.54,State,79.26,CBSE,Commerce,65.91,Business,0.0,,0,1,1,5.5,7.1,83.7,7.0,0,0,4,2,1,10.93
+STU000014,Male,21,Tier 2,52.61,State,53.89,State,Commerce,60.8,Engineering,0.0,,1,7,4,5.1,7.1,39.6,5.9,16,2,3,0,1,9.77
+STU000015,Male,20,Tier 1,48.54,CBSE,40.0,State,Science,47.5,Engineering,0.0,,1,4,2,2.6,2.3,77.0,2.1,21,0,5,0,1,10.9
+STU000016,Male,22,Tier 2,93.54,State,92.14,CBSE,Commerce,94.48,Engineering,0.0,,1,7,1,8.7,9.3,26.0,9.3,34,0,5,0,1,16.92
+STU000017,Male,22,Tier 3,78.63,State,93.74,ICSE,Science,95.16,Other,0.0,,2,3,2,3.5,3.4,60.7,4.0,0,0,6,0,1,10.41
+STU000018,Male,21,Tier 3,70.29,CBSE,71.68,ICSE,Commerce,58.36,Arts,0.0,,0,3,2,1.7,1.3,11.6,1.0,24,0,0,1,0,0.0
+STU000019,Male,22,Tier 2,55.44,State,53.56,State,Science,54.74,Science,61.65,Marketing & HR,4,4,2,4.1,5.0,67.0,6.6,9,1,5,0,1,11.17
+STU000020,Male,20,Tier 2,79.5,CBSE,79.94,CBSE,Science,79.96,Business,0.0,,1,5,0,3.8,5.7,48.6,5.8,0,5,3,1,1,10.53
+STU000021,Female,23,Tier 3,82.53,ICSE,87.4,State,Commerce,91.36,Business,0.0,,3,3,2,7.0,7.1,64.1,6.2,35,1,2,0,1,15.49
+STU000022,Male,21,Tier 2,83.6,State,87.89,CBSE,Science,83.46,Science,0.0,,2,4,0,3.3,3.0,43.9,2.7,0,0,0,0,0,0.0
+STU000023,Male,22,Tier 3,82.57,State,85.62,ICSE,Arts,90.19,Science,0.0,,0,4,1,5.3,7.4,44.7,8.9,14,0,2,0,1,10.73
+STU000024,Male,23,Tier 2,86.36,State,87.02,State,Commerce,85.8,Engineering,0.0,,0,2,2,6.5,6.4,51.0,6.8,35,0,2,2,0,0.0
+STU000025,Male,19,Tier 1,69.2,State,65.05,CBSE,Science,73.12,Business,0.0,,3,9,5,5.0,4.7,59.6,4.9,0,0,0,0,1,11.11
+STU000026,Female,21,Tier 1,65.23,CBSE,69.24,State,Science,63.76,Engineering,0.0,,2,2,0,4.7,6.9,74.7,6.9,0,1,0,1,1,10.47
+STU000027,Male,20,Tier 3,75.59,State,69.97,State,Arts,54.66,Business,51.82,Marketing & Finance,2,7,3,3.3,1.7,56.2,1.0,0,1,0,0,1,8.63
+STU000028,Male,24,Tier 1,63.01,CBSE,63.25,CBSE,Science,61.91,Business,74.36,Marketing & HR,0,2,1,6.0,7.2,51.6,8.2,0,0,4,1,0,0.0
+STU000029,Female,21,Tier 1,75.27,ICSE,69.57,CBSE,Commerce,68.53,Arts,0.0,,1,4,0,7.3,10.0,63.7,10.0,24,2,7,0,1,11.87
+STU000030,Male,20,Tier 1,54.01,State,58.23,State,Science,52.47,Engineering,67.78,Finance & HR,2,3,1,4.9,3.8,92.7,4.0,0,1,3,0,1,10.53
+STU000031,Female,22,Tier 2,71.05,State,76.2,State,Commerce,73.07,Business,0.0,,1,6,3,5.4,6.0,51.4,6.8,24,3,4,0,1,11.39
+STU000032,Male,22,Tier 2,81.36,CBSE,69.84,ICSE,Commerce,68.62,Engineering,67.07,Finance & HR,2,3,3,7.3,9.0,44.7,9.1,0,2,3,1,1,11.11
+STU000033,Male,23,Tier 3,88.36,ICSE,91.89,CBSE,Science,89.0,Business,56.73,Finance & HR,2,3,1,5.2,7.1,44.6,7.6,0,0,3,1,1,11.36
+STU000034,Female,22,Tier 2,75.18,CBSE,92.35,ICSE,Science,78.42,Engineering,0.0,,1,2,3,4.7,4.5,57.8,5.5,0,0,6,4,1,12.17
+STU000035,Female,25,Tier 2,78.4,CBSE,89.87,CBSE,Science,77.09,Business,0.0,,2,2,3,6.1,6.3,89.1,5.7,0,0,2,0,1,11.48
+STU000036,Female,20,Tier 3,72.78,ICSE,80.18,State,Commerce,93.6,Science,0.0,,2,3,5,7.9,6.6,68.4,5.8,0,3,5,2,0,0.0
+STU000037,Male,20,Tier 2,82.31,CBSE,89.27,CBSE,Commerce,94.94,Engineering,0.0,,0,3,1,4.2,3.4,85.8,3.1,33,1,6,0,1,13.81
+STU000038,Male,24,Tier 2,71.57,State,71.36,CBSE,Arts,69.07,Engineering,0.0,,3,3,2,4.5,5.1,21.4,3.6,6,1,1,0,0,0.0
+STU000039,Female,24,Tier 3,80.23,CBSE,79.68,ICSE,Commerce,79.25,Business,0.0,,3,4,3,4.8,5.4,84.5,6.1,0,1,6,1,1,10.5
+STU000040,Male,21,Tier 2,60.3,ICSE,57.37,CBSE,Commerce,51.68,Business,0.0,,4,7,7,3.7,1.2,100.0,1.0,0,2,6,0,1,11.97
+STU000041,Male,21,Tier 2,59.68,State,65.02,ICSE,Science,64.36,Engineering,0.0,,2,2,1,3.5,4.2,45.8,5.6,14,3,6,1,1,8.93
+STU000042,Male,21,Tier 2,74.9,State,75.5,State,Commerce,86.42,Business,0.0,,0,0,4,7.0,6.1,44.5,6.8,26,2,0,1,0,0.0
+STU000043,Male,23,Tier 2,77.55,State,79.58,CBSE,Arts,81.83,Engineering,0.0,,3,4,2,1.8,5.3,59.9,4.2,24,1,9,0,1,15.14
+STU000044,Female,23,Tier 1,62.32,CBSE,64.17,State,Arts,56.35,Science,74.34,Marketing & HR,3,2,3,7.2,6.3,33.3,6.3,0,0,3,0,1,10.21
+STU000045,Male,21,Tier 3,75.72,State,82.62,CBSE,Science,71.51,Engineering,0.0,,1,6,0,5.7,7.6,64.4,6.4,33,1,2,5,1,12.22
+STU000046,Female,21,Tier 3,61.72,State,58.1,State,Science,68.76,Science,0.0,,3,3,0,7.8,9.7,85.4,8.9,0,2,3,0,1,9.68
+STU000047,Male,20,Tier 3,67.97,State,55.97,CBSE,Science,54.54,Science,0.0,,0,4,0,9.8,10.0,66.1,10.0,0,0,1,2,1,6.75
+STU000048,Male,19,Tier 2,80.25,State,73.38,CBSE,Commerce,47.64,Business,0.0,,1,2,5,3.7,3.5,63.4,4.0,14,1,2,0,1,10.14
+STU000049,Male,19,Tier 1,74.82,State,66.92,State,Science,58.04,Arts,57.37,Marketing & HR,1,6,1,8.9,8.8,43.5,8.3,21,0,2,1,1,13.44
+STU000050,Male,20,Tier 3,53.06,CBSE,61.65,State,Commerce,46.6,Engineering,0.0,,1,4,0,4.9,5.5,53.9,4.3,0,0,2,1,1,5.99
+STU000051,Female,19,Tier 3,86.89,State,98.16,CBSE,Science,88.66,Arts,0.0,,2,0,8,3.6,5.3,41.6,5.7,24,1,3,0,1,11.38
+STU000052,Female,21,Tier 3,68.28,CBSE,69.69,CBSE,Science,68.64,Engineering,0.0,,1,1,1,6.7,8.1,57.4,7.7,0,0,5,0,1,9.57
+STU000053,Female,19,Tier 3,51.92,CBSE,52.92,State,Arts,53.21,Business,0.0,,1,5,3,6.2,7.1,88.6,7.7,18,1,7,2,1,8.8
+STU000054,Female,23,Tier 1,77.73,ICSE,80.15,ICSE,Science,69.67,Business,50.0,Finance & HR,5,3,4,7.3,8.0,37.2,6.4,12,1,0,2,1,16.79
+STU000055,Female,22,Tier 3,75.75,ICSE,89.51,State,Commerce,82.88,Other,0.0,,3,3,2,9.8,7.1,39.6,6.5,8,1,6,5,1,10.44
+STU000056,Female,23,Tier 3,61.26,State,68.16,State,Science,80.2,Science,0.0,,1,4,4,2.7,4.0,50.8,4.5,5,1,2,2,1,8.22
+STU000057,Male,22,Tier 3,70.97,State,67.67,State,Commerce,79.5,Engineering,0.0,,1,4,2,7.1,7.5,44.5,8.6,28,1,0,1,1,13.08
+STU000058,Male,22,Tier 2,88.16,State,85.18,CBSE,Commerce,77.74,Arts,70.12,Marketing & Finance,0,3,2,6.8,9.3,31.9,10.0,0,3,1,4,1,7.31
+STU000059,Male,20,Tier 2,79.01,State,91.24,CBSE,Science,97.36,Other,63.19,Marketing & HR,1,2,2,6.8,7.1,55.9,7.9,0,1,1,2,0,0.0
+STU000060,Male,19,Tier 2,93.76,State,88.07,CBSE,Science,84.59,Business,0.0,,1,3,3,4.9,6.8,68.2,5.2,23,4,3,4,1,15.73
+STU000061,Male,25,Tier 2,77.04,CBSE,70.33,CBSE,Arts,55.52,Other,72.36,Finance & HR,2,4,6,4.1,4.6,63.6,5.0,35,2,5,0,1,12.68
+STU000062,Male,21,Tier 1,74.62,ICSE,77.26,State,Science,71.68,Science,69.22,Finance & HR,1,2,4,5.2,5.3,71.3,6.2,19,2,4,0,1,13.32
+STU000063,Female,19,Tier 1,88.97,State,91.21,CBSE,Science,84.34,Business,0.0,,0,3,6,7.2,9.5,16.7,9.5,36,0,3,0,1,19.81
+STU000064,Male,20,Tier 1,62.88,State,58.46,ICSE,Science,71.2,Arts,0.0,,2,3,0,10.0,10.0,64.4,9.6,24,0,2,0,1,11.84
+STU000065,Male,23,Tier 3,70.16,State,59.02,State,Science,66.92,Science,0.0,,1,6,0,3.8,4.7,77.7,4.5,1,0,3,1,0,0.0
+STU000066,Male,20,Tier 2,81.27,State,86.46,State,Commerce,89.94,Engineering,59.71,Marketing & Finance,1,2,1,3.5,5.2,56.3,4.1,25,2,3,0,1,13.53
+STU000067,Male,21,Tier 1,73.66,State,70.6,State,Commerce,78.31,Engineering,0.0,,1,7,1,8.3,10.0,51.3,9.9,15,4,3,1,0,0.0
+STU000068,Female,22,Tier 1,83.72,State,91.01,State,Science,86.76,Engineering,0.0,,1,0,0,6.9,5.7,45.9,7.6,0,2,1,0,0,0.0
+STU000069,Male,25,Tier 3,72.86,State,67.08,CBSE,Commerce,65.8,Arts,0.0,,0,1,2,6.9,7.7,74.8,9.5,30,0,0,0,1,11.0
+STU000070,Other,18,Tier 2,81.99,State,77.09,State,Science,68.85,Engineering,59.58,Marketing & HR,3,6,0,3.0,5.5,78.2,6.7,13,1,0,0,1,10.99
+STU000071,Female,21,Tier 2,62.41,State,59.03,ICSE,Commerce,62.59,Business,0.0,,4,5,4,3.6,6.6,63.0,6.0,25,1,4,2,1,11.29
+STU000072,Male,26,Tier 3,70.82,State,68.93,ICSE,Commerce,62.28,Engineering,0.0,,4,3,2,6.7,7.2,86.7,5.8,4,1,3,1,1,12.14
+STU000073,Male,20,Tier 3,63.81,ICSE,73.91,CBSE,Science,67.79,Science,63.74,Finance & HR,2,2,1,5.0,6.2,78.4,5.5,7,2,6,2,1,8.57
+STU000074,Female,20,Tier 3,66.52,State,53.31,CBSE,Science,45.0,Business,0.0,,1,1,6,7.2,6.5,68.4,5.7,29,1,3,5,1,12.0
+STU000075,Female,20,Tier 3,49.97,ICSE,49.52,CBSE,Science,51.18,Engineering,0.0,,5,7,2,6.8,6.6,91.4,6.9,22,3,7,1,1,12.25
+STU000076,Female,21,Tier 2,66.47,State,59.27,ICSE,Commerce,65.2,Business,0.0,,2,5,0,7.1,6.9,35.2,7.5,23,1,7,0,1,9.6
+STU000077,Female,21,Tier 2,79.11,CBSE,70.03,State,Arts,65.17,Business,0.0,,1,3,3,3.8,3.1,71.2,3.8,34,1,5,0,1,11.77
+STU000078,Male,22,Tier 1,58.01,State,47.18,State,Arts,66.98,Arts,0.0,,0,5,2,7.3,10.0,86.9,9.7,14,3,4,0,1,11.69
+STU000079,Male,22,Tier 1,55.34,CBSE,68.05,CBSE,Commerce,74.9,Science,0.0,,3,0,1,3.9,3.1,52.2,4.5,15,0,3,1,1,11.19
+STU000080,Male,22,Tier 1,62.98,ICSE,65.22,State,Commerce,55.19,Business,0.0,,2,3,3,6.3,8.9,52.8,8.2,0,0,2,0,1,9.69
+STU000081,Female,21,Tier 2,54.43,State,59.74,State,Science,57.3,Other,70.76,Finance & HR,0,4,0,7.4,6.3,42.5,5.3,6,2,2,0,1,6.66
+STU000082,Female,26,Tier 2,88.22,State,93.31,ICSE,Commerce,87.61,Engineering,0.0,,4,7,2,5.8,5.7,54.3,6.7,22,0,2,0,1,14.21
+STU000083,Male,22,Tier 2,66.74,State,59.99,CBSE,Science,59.39,Engineering,0.0,,0,9,5,9.2,7.9,65.6,7.7,0,1,9,1,1,11.6
+STU000084,Male,20,Tier 2,86.85,State,86.58,CBSE,Commerce,76.49,Engineering,0.0,,2,5,1,10.0,9.6,90.8,9.1,0,2,1,0,1,15.42
+STU000085,Male,21,Tier 2,74.77,CBSE,77.11,State,Arts,70.28,Engineering,0.0,,0,4,6,2.6,2.2,59.7,2.0,27,1,4,0,1,11.28
+STU000086,Male,23,Tier 3,72.4,CBSE,79.67,CBSE,Commerce,81.25,Engineering,0.0,,1,3,1,5.8,6.0,48.7,6.1,0,1,4,0,1,9.63
+STU000087,Female,22,Tier 3,67.33,CBSE,67.14,CBSE,Commerce,53.36,Engineering,0.0,,0,2,0,8.6,6.8,100.0,6.9,36,0,4,0,1,14.01
+STU000088,Female,22,Tier 2,62.41,State,60.1,State,Science,55.82,Engineering,50.0,Finance & HR,1,3,2,2.9,2.7,63.3,3.0,8,2,1,2,0,0.0
+STU000089,Female,24,Tier 1,47.48,State,40.0,State,Science,45.0,Engineering,77.38,Marketing & HR,1,4,4,8.6,9.5,51.1,9.4,33,3,5,0,1,13.33
+STU000090,Male,21,Tier 3,70.6,CBSE,67.23,CBSE,Commerce,67.4,Business,0.0,,4,3,0,5.6,5.9,66.6,4.8,0,1,1,1,1,9.77
+STU000091,Male,18,Tier 1,70.72,CBSE,65.21,CBSE,Commerce,49.54,Science,52.38,Marketing & Finance,4,1,0,4.5,6.9,71.5,8.4,29,3,4,2,1,12.87
+STU000092,Female,26,Tier 2,80.98,CBSE,92.65,State,Science,82.02,Engineering,62.52,Finance & HR,2,3,3,7.3,4.4,84.2,6.1,11,2,2,0,1,15.53
+STU000093,Female,21,Tier 1,72.18,CBSE,88.55,State,Arts,93.24,Science,65.81,Marketing & HR,1,2,1,5.7,6.9,71.4,7.5,5,0,4,0,1,11.4
+STU000094,Female,20,Tier 2,70.58,CBSE,63.43,State,Science,69.52,Engineering,0.0,,4,2,3,6.6,7.9,68.7,8.8,1,1,2,1,1,12.37
+STU000095,Female,22,Tier 2,74.51,ICSE,84.78,State,Commerce,88.31,Engineering,0.0,,3,1,4,7.1,3.6,56.8,4.0,0,0,4,1,1,15.16
+STU000096,Male,22,Tier 3,76.1,State,92.54,CBSE,Science,76.81,Other,77.45,Finance & HR,1,5,0,5.8,7.6,67.5,7.7,29,2,1,0,1,9.99
+STU000097,Male,22,Tier 3,66.85,State,62.59,State,Science,57.96,Business,0.0,,2,2,2,6.0,4.9,48.5,5.4,0,0,1,0,1,7.66
+STU000098,Male,25,Tier 3,73.51,CBSE,64.35,State,Science,51.42,Engineering,59.95,Marketing & HR,3,3,2,3.6,6.9,69.4,4.9,0,1,4,0,1,9.0
+STU000099,Male,21,Tier 3,67.06,State,56.56,State,Commerce,65.09,Engineering,0.0,,1,4,0,4.7,8.0,66.3,6.6,35,0,3,5,0,0.0
+STU000100,Male,19,Tier 3,54.76,State,64.58,CBSE,Science,58.42,Arts,0.0,,2,0,2,4.7,4.9,59.5,5.3,0,0,0,1,1,6.79
+STU000101,Male,24,Tier 3,66.08,CBSE,70.44,ICSE,Commerce,51.29,Engineering,0.0,,1,7,5,6.7,4.4,90.1,2.6,24,4,6,0,1,13.14
+STU000102,Female,20,Tier 1,76.55,CBSE,72.39,State,Science,77.53,Science,0.0,,2,7,2,9.6,9.9,47.1,8.2,17,2,2,0,1,14.59
+STU000103,Male,22,Tier 3,78.73,CBSE,83.83,CBSE,Science,80.37,Other,54.35,Marketing & HR,3,7,3,6.1,6.6,77.0,7.9,0,0,2,0,1,11.35
+STU000104,Male,20,Tier 1,89.42,CBSE,100.0,CBSE,Science,100.0,Engineering,0.0,,2,3,3,2.8,3.2,89.5,4.2,16,1,0,0,1,15.58
+STU000105,Female,23,Tier 3,81.96,ICSE,74.4,State,Science,84.89,Business,0.0,,0,5,1,4.5,4.4,55.1,5.0,16,5,2,2,1,10.7
+STU000106,Male,24,Tier 1,71.8,State,60.64,CBSE,Arts,67.31,Science,0.0,,5,0,1,7.1,7.6,34.2,8.4,2,1,4,0,1,12.47
+STU000107,Male,20,Tier 3,57.06,State,56.16,CBSE,Arts,45.0,Business,0.0,,4,8,4,5.7,6.1,57.6,7.1,1,3,0,0,1,8.57
+STU000108,Female,20,Tier 3,82.58,State,85.16,State,Science,75.31,Engineering,0.0,,0,2,4,7.2,6.6,57.2,7.1,0,1,1,2,1,9.45
+STU000109,Male,24,Tier 2,97.06,CBSE,100.0,State,Science,86.94,Business,59.8,Marketing & HR,1,0,0,4.6,6.1,45.6,5.9,0,3,2,0,1,9.5
+STU000110,Male,23,Tier 3,67.22,State,65.4,State,Arts,71.13,Engineering,0.0,,0,3,2,3.0,3.3,44.8,3.1,4,0,4,0,1,6.95
+STU000111,Male,19,Tier 1,70.09,State,74.49,CBSE,Arts,62.29,Engineering,0.0,,3,4,2,5.2,6.3,66.9,7.5,35,3,1,0,1,17.03
+STU000112,Male,20,Tier 1,75.5,CBSE,68.12,CBSE,Arts,45.64,Engineering,74.43,Marketing & Finance,0,3,1,2.8,3.4,37.8,3.8,36,1,3,0,1,12.15
+STU000113,Female,21,Tier 1,61.65,CBSE,57.68,CBSE,Commerce,52.83,Engineering,0.0,,2,3,2,7.1,5.8,88.8,5.9,0,2,5,0,1,11.51
+STU000114,Female,23,Tier 1,68.22,State,58.68,CBSE,Commerce,58.35,Science,59.99,Marketing & HR,2,3,5,5.4,3.5,61.4,2.6,0,1,1,0,1,11.46
+STU000115,Female,20,Tier 1,75.84,CBSE,81.71,CBSE,Arts,93.79,Other,0.0,,3,2,2,2.0,6.0,55.1,4.7,0,0,4,1,1,12.28
+STU000116,Female,22,Tier 3,90.88,State,83.58,ICSE,Science,54.57,Business,0.0,,4,4,1,4.2,5.9,44.7,8.0,21,1,5,1,1,11.69
+STU000117,Female,20,Tier 3,59.27,State,53.75,ICSE,Science,47.58,Engineering,0.0,,2,5,0,5.4,6.3,78.3,6.5,0,0,1,0,1,8.68
+STU000118,Male,21,Tier 3,61.19,State,54.3,CBSE,Science,53.59,Engineering,0.0,,3,0,3,8.5,9.3,34.8,10.0,11,0,3,1,1,11.22
+STU000119,Female,22,Tier 2,72.83,CBSE,70.86,State,Commerce,73.83,Science,71.07,Marketing & Finance,1,1,1,4.6,3.2,41.4,3.2,25,0,3,0,1,9.48
+STU000120,Male,19,Tier 2,65.99,State,49.85,CBSE,Commerce,45.0,Engineering,0.0,,2,3,3,7.3,8.0,86.2,8.8,0,0,1,1,1,9.12
+STU000121,Female,20,Tier 2,64.64,ICSE,55.37,State,Commerce,45.0,Engineering,62.97,Marketing & Finance,2,2,2,7.0,9.4,76.0,9.1,8,0,7,0,1,11.85
+STU000122,Female,23,Tier 1,64.95,State,62.35,State,Science,69.49,Engineering,0.0,,2,4,2,7.9,8.0,74.0,7.9,0,0,2,0,1,14.12
+STU000123,Male,20,Tier 2,59.58,State,61.29,State,Science,55.03,Other,0.0,,2,3,4,4.3,7.4,78.9,5.9,3,2,2,0,1,9.81
+STU000124,Male,22,Tier 3,81.9,State,78.42,State,Arts,69.85,Science,0.0,,2,2,6,8.0,10.0,76.4,10.0,0,0,3,0,1,9.75
+STU000125,Male,22,Tier 1,64.17,CBSE,57.62,State,Science,68.18,Engineering,0.0,,3,3,1,4.5,8.4,42.1,8.7,0,0,2,1,1,9.73
+STU000126,Male,22,Tier 1,75.65,State,71.89,CBSE,Science,81.92,Science,0.0,,3,3,1,1.8,2.4,76.8,1.0,27,4,4,2,1,12.67
+STU000127,Female,20,Tier 2,42.96,CBSE,52.31,State,Science,59.09,Science,0.0,,1,4,4,5.2,4.3,87.6,4.2,36,0,1,0,1,13.33
+STU000128,Female,21,Tier 3,92.74,State,93.82,State,Science,100.0,Business,50.0,Marketing & HR,1,3,5,7.6,6.0,62.3,6.5,31,2,2,3,1,14.7
+STU000129,Male,22,Tier 2,54.06,State,44.79,State,Science,45.0,Business,0.0,,2,1,4,5.5,3.6,64.3,3.2,0,3,0,0,1,9.73
+STU000130,Male,23,Tier 3,69.49,ICSE,79.14,CBSE,Science,100.0,Engineering,50.0,Marketing & HR,2,2,5,6.6,9.5,61.3,9.7,0,0,2,0,1,11.58
+STU000131,Male,23,Tier 3,75.53,CBSE,77.69,CBSE,Arts,71.1,Engineering,0.0,,3,4,0,3.8,4.4,63.5,5.9,4,0,0,2,0,0.0
+STU000132,Male,22,Tier 2,67.85,ICSE,81.43,State,Commerce,71.38,Science,0.0,,2,4,0,1.4,1.3,87.7,1.6,0,3,4,0,0,0.0
+STU000133,Male,21,Tier 2,69.07,State,83.13,State,Science,80.73,Engineering,0.0,,0,4,6,6.3,5.2,56.6,4.4,16,1,2,0,1,13.61
+STU000134,Male,20,Tier 3,57.19,State,46.98,CBSE,Science,52.76,Engineering,52.42,Marketing & Finance,2,0,1,2.4,1.7,65.7,1.3,32,2,3,2,1,9.93
+STU000135,Female,23,Tier 2,76.96,CBSE,82.7,State,Commerce,78.68,Engineering,58.28,Marketing & HR,0,4,4,7.4,9.0,46.7,7.5,24,2,3,0,1,13.97
+STU000136,Male,22,Tier 1,62.62,State,65.22,CBSE,Science,60.81,Science,65.31,Marketing & Finance,3,7,0,2.6,3.3,70.0,1.4,0,2,0,0,1,9.92
+STU000137,Male,21,Tier 2,78.0,State,72.59,State,Science,78.53,Engineering,67.31,Finance & HR,2,3,2,8.5,9.4,48.1,8.8,5,0,2,1,1,13.6
+STU000138,Female,25,Tier 3,76.44,State,89.26,ICSE,Commerce,79.21,Engineering,0.0,,1,6,1,6.0,8.9,87.6,8.8,0,4,8,0,1,11.5
+STU000139,Male,23,Tier 1,80.0,CBSE,84.1,CBSE,Arts,83.97,Business,0.0,,2,8,1,7.8,4.5,50.7,5.2,0,1,1,2,1,14.14
+STU000140,Female,22,Tier 2,68.63,State,74.39,CBSE,Science,88.82,Business,68.33,Finance & HR,3,2,0,6.2,8.1,98.9,7.8,0,1,2,0,1,13.44
+STU000141,Female,21,Tier 3,69.8,State,85.46,State,Commerce,76.16,Business,50.0,Marketing & Finance,0,2,3,4.7,4.1,22.5,4.9,0,0,1,0,1,7.17
+STU000142,Male,21,Tier 3,71.62,CBSE,72.44,State,Science,61.82,Engineering,81.13,Marketing & HR,3,3,0,7.3,7.6,64.7,7.7,0,0,5,0,1,10.24
+STU000143,Male,24,Tier 1,100.0,State,92.64,State,Arts,89.99,Engineering,64.31,Marketing & HR,3,4,0,6.7,6.9,72.8,7.7,0,0,4,3,1,17.96
+STU000144,Male,21,Tier 2,73.0,CBSE,81.22,State,Science,70.18,Business,0.0,,2,3,3,4.4,4.8,85.2,4.3,0,2,5,0,1,12.28
+STU000145,Male,23,Tier 2,79.91,State,87.0,CBSE,Commerce,99.33,Science,73.42,Marketing & HR,1,0,3,8.0,7.9,72.9,8.8,15,4,2,0,1,12.71
+STU000146,Male,24,Tier 3,73.78,State,70.46,State,Arts,45.0,Engineering,0.0,,1,3,4,4.8,5.1,46.9,5.2,29,4,3,0,1,10.32
+STU000147,Female,21,Tier 3,64.17,CBSE,55.45,ICSE,Science,45.0,Business,70.77,Marketing & Finance,2,1,0,6.6,6.8,70.6,7.9,0,4,3,2,1,8.9
+STU000148,Male,22,Tier 1,40.0,State,49.66,CBSE,Arts,54.09,Engineering,79.01,Marketing & Finance,0,0,1,5.5,5.3,61.1,5.6,30,0,2,0,1,10.73
+STU000149,Male,20,Tier 2,89.66,ICSE,82.88,CBSE,Commerce,81.61,Science,0.0,,0,6,2,9.0,7.6,52.9,7.1,0,0,6,0,1,10.34
+STU000150,Male,22,Tier 2,83.38,State,76.67,State,Science,77.74,Arts,0.0,,1,3,4,9.4,8.7,66.2,10.0,0,1,1,0,1,11.1
+STU000151,Female,20,Tier 2,77.06,State,76.86,CBSE,Science,68.51,Business,0.0,,3,1,0,5.4,7.3,88.6,7.5,13,1,5,2,1,12.48
+STU000152,Male,22,Tier 2,100.0,State,100.0,State,Science,100.0,Business,0.0,,5,4,2,6.9,7.4,35.2,6.3,13,1,3,4,1,17.98
+STU000153,Male,20,Tier 2,88.55,CBSE,97.5,CBSE,Science,97.0,Engineering,0.0,,1,3,0,4.3,5.1,82.8,5.1,14,2,3,0,1,14.95
+STU000154,Male,21,Tier 2,56.8,ICSE,48.37,State,Science,57.31,Business,58.19,Finance & HR,2,3,2,4.4,3.8,37.8,4.9,34,1,2,3,0,0.0
+STU000155,Other,22,Tier 3,71.9,State,67.87,CBSE,Science,63.28,Arts,69.84,Marketing & HR,2,0,4,7.4,7.3,20.4,7.0,0,0,3,0,1,7.56
+STU000156,Male,21,Tier 3,81.08,State,69.19,State,Commerce,70.78,Business,56.55,Marketing & Finance,0,2,2,6.2,7.2,82.6,5.5,0,4,0,0,1,8.39
+STU000157,Female,22,Tier 1,83.77,State,82.47,CBSE,Science,87.27,Engineering,0.0,,0,3,6,5.5,8.0,62.2,6.4,20,0,5,1,1,18.69
+STU000158,Female,22,Tier 1,74.44,State,78.45,State,Science,68.48,Other,73.43,Marketing & HR,1,3,1,5.5,9.3,47.8,8.1,0,3,2,0,1,8.99
+STU000159,Male,22,Tier 1,67.84,ICSE,72.82,ICSE,Arts,72.5,Engineering,0.0,,1,3,5,7.4,6.8,54.6,7.2,0,0,5,0,1,14.75
+STU000160,Female,22,Tier 1,58.82,ICSE,64.67,State,Science,68.07,Other,0.0,,2,2,2,4.1,4.8,9.1,5.1,0,1,2,1,0,0.0
+STU000161,Male,24,Tier 1,80.72,ICSE,83.71,State,Science,64.33,Engineering,0.0,,2,3,3,7.5,8.6,62.8,7.8,0,0,2,6,0,0.0
+STU000162,Female,22,Tier 2,73.87,ICSE,72.41,CBSE,Science,64.99,Science,0.0,,2,3,4,2.3,2.4,59.0,2.0,0,1,4,5,1,8.3
+STU000163,Female,21,Tier 1,58.61,State,52.59,CBSE,Science,45.0,Arts,0.0,,1,6,0,3.1,2.6,69.7,1.8,0,1,2,0,1,6.7
+STU000164,Male,19,Tier 1,91.33,State,100.0,CBSE,Science,93.08,Science,0.0,,0,2,2,6.9,7.7,48.9,8.7,5,0,4,5,0,0.0
+STU000165,Male,22,Tier 2,77.0,ICSE,78.11,State,Science,93.05,Engineering,0.0,,0,2,0,9.9,10.0,43.0,8.6,10,0,2,4,1,13.09
+STU000166,Female,21,Tier 2,91.04,State,88.17,State,Arts,95.39,Business,76.88,Finance & HR,1,6,2,5.8,4.8,35.2,5.2,12,3,0,1,1,12.18
+STU000167,Male,21,Tier 3,62.75,State,65.67,ICSE,Arts,61.59,Engineering,0.0,,2,0,5,7.6,8.0,73.0,9.4,0,1,3,0,1,11.02
+STU000168,Male,19,Tier 3,70.69,State,71.64,State,Commerce,83.53,Arts,83.47,Marketing & Finance,0,3,0,10.0,9.4,36.6,8.8,0,1,2,0,1,8.53
+STU000169,Male,22,Tier 3,53.72,CBSE,53.2,State,Science,52.69,Engineering,0.0,,1,4,0,5.6,7.6,80.3,6.5,35,0,2,1,0,0.0
+STU000170,Female,23,Tier 2,59.83,State,61.87,State,Commerce,52.19,Engineering,0.0,,4,2,0,8.1,6.4,56.0,6.9,21,1,5,0,1,12.6
+STU000171,Female,21,Tier 3,67.1,CBSE,75.3,State,Arts,82.14,Other,0.0,,1,2,1,10.0,10.0,39.8,9.0,30,2,0,4,1,11.25
+STU000172,Male,23,Tier 2,90.92,State,85.47,ICSE,Commerce,91.69,Engineering,0.0,,0,3,1,5.4,4.2,83.9,3.9,36,1,1,0,1,17.58
+STU000173,Male,20,Tier 3,61.71,CBSE,68.05,ICSE,Science,83.01,Engineering,80.22,Finance & HR,2,3,0,7.1,8.0,72.2,7.6,0,3,3,0,1,9.1
+STU000174,Male,22,Tier 3,75.05,CBSE,70.74,ICSE,Commerce,65.18,Engineering,0.0,,5,5,1,1.8,1.2,76.3,1.7,5,2,3,0,1,10.03
+STU000175,Female,20,Tier 3,46.06,State,52.02,State,Science,45.0,Engineering,0.0,,2,9,0,6.3,5.0,58.1,4.8,29,2,2,2,0,0.0
+STU000176,Male,21,Tier 2,54.22,CBSE,45.92,State,Science,45.0,Engineering,0.0,,2,3,2,7.9,9.7,81.0,10.0,0,1,3,0,1,10.57
+STU000177,Female,21,Tier 1,99.87,State,96.77,CBSE,Commerce,100.0,Science,0.0,,1,7,2,7.4,8.1,58.6,8.0,8,0,3,0,1,14.81
+STU000178,Male,20,Tier 3,77.26,CBSE,72.44,CBSE,Arts,73.24,Science,59.71,Finance & HR,4,4,3,4.0,3.5,53.4,3.4,0,1,6,0,1,10.04
+STU000179,Female,20,Tier 3,61.33,State,63.64,State,Science,76.91,Engineering,0.0,,1,6,5,2.7,2.2,65.8,2.1,30,0,7,0,1,11.45
+STU000180,Male,22,Tier 3,55.67,State,59.1,State,Commerce,53.6,Engineering,0.0,,3,1,2,4.8,8.7,72.1,9.9,0,2,3,0,1,8.77
+STU000181,Male,20,Tier 2,65.82,State,72.01,State,Arts,83.43,Engineering,72.06,Marketing & Finance,5,5,2,2.9,2.8,50.4,2.3,25,0,1,0,1,15.7
+STU000182,Male,24,Tier 3,77.04,State,75.43,CBSE,Arts,69.86,Engineering,0.0,,3,1,1,8.0,9.9,50.3,10.0,22,2,1,0,1,11.42
+STU000183,Female,22,Tier 2,84.42,State,80.01,CBSE,Science,74.63,Engineering,0.0,,1,0,0,8.9,9.5,60.4,10.0,13,0,2,0,1,14.66
+STU000184,Female,21,Tier 1,65.84,ICSE,75.42,State,Science,69.28,Engineering,58.29,Marketing & HR,4,3,2,4.3,3.8,53.7,2.7,0,0,3,3,1,13.18
+STU000185,Male,22,Tier 2,79.83,CBSE,78.71,CBSE,Commerce,76.94,Arts,50.0,Marketing & HR,0,5,2,7.1,8.2,57.0,8.0,0,0,1,0,1,8.09
+STU000186,Female,22,Tier 3,73.61,State,72.9,CBSE,Science,56.68,Business,51.32,Finance & HR,1,5,4,6.8,8.4,70.3,8.2,0,1,2,0,1,10.64
+STU000187,Female,22,Tier 3,54.32,State,52.65,State,Commerce,45.0,Engineering,74.86,Marketing & HR,2,3,0,8.8,9.1,84.3,10.0,0,1,1,4,0,0.0
+STU000188,Female,22,Tier 1,84.29,State,98.44,CBSE,Commerce,89.27,Engineering,74.33,Marketing & Finance,1,1,0,7.5,8.7,80.1,8.5,1,0,7,5,1,14.63
+STU000189,Male,24,Tier 1,78.55,State,78.61,State,Science,87.33,Engineering,68.38,Finance & HR,2,3,0,8.5,8.0,38.1,8.2,10,5,2,1,1,15.67
+STU000190,Male,23,Tier 1,100.0,State,100.0,CBSE,Commerce,98.16,Arts,0.0,,2,6,2,8.8,10.0,33.8,10.0,14,0,3,1,1,14.35
+STU000191,Male,24,Tier 2,72.98,CBSE,67.12,State,Science,59.73,Engineering,0.0,,1,3,3,2.6,5.2,45.7,6.1,12,1,4,0,1,11.04
+STU000192,Female,23,Tier 1,54.25,State,40.46,State,Science,45.0,Business,0.0,,1,3,2,7.4,9.2,73.2,9.7,0,0,1,0,1,9.97
+STU000193,Female,22,Tier 2,75.64,CBSE,79.38,CBSE,Science,78.69,Science,60.31,Finance & HR,2,3,7,7.2,7.4,54.3,8.0,25,1,2,0,1,12.54
+STU000194,Female,21,Tier 2,65.62,CBSE,75.57,State,Commerce,87.18,Science,0.0,,0,1,1,4.4,3.2,49.1,4.2,29,0,9,4,1,12.12
+STU000195,Male,21,Tier 1,60.16,State,61.01,State,Commerce,63.67,Science,0.0,,1,3,7,10.0,10.0,43.4,10.0,17,2,2,2,1,13.23
+STU000196,Male,23,Tier 3,64.11,CBSE,58.1,State,Science,72.4,Business,81.07,Marketing & HR,0,0,2,5.7,7.5,69.6,7.1,0,0,2,0,0,0.0
+STU000197,Female,24,Tier 1,67.61,CBSE,69.83,State,Science,53.82,Arts,59.91,Marketing & HR,1,4,2,5.4,6.7,33.9,7.9,0,3,6,0,1,8.12
+STU000198,Female,20,Tier 2,87.37,State,82.2,CBSE,Science,58.54,Other,0.0,,1,3,5,5.4,10.0,53.1,9.8,36,0,2,4,0,0.0
+STU000199,Female,23,Tier 3,72.14,CBSE,64.6,State,Commerce,68.43,Business,0.0,,0,3,2,7.2,9.1,56.6,7.0,31,2,5,0,1,11.77
+STU000200,Female,23,Tier 3,55.71,State,64.36,CBSE,Science,52.73,Science,0.0,,2,2,1,1.6,5.0,54.8,6.5,0,0,4,0,1,6.41
+STU000201,Female,20,Tier 3,74.61,State,78.92,State,Commerce,81.26,Business,0.0,,3,3,5,6.0,4.4,76.7,4.2,8,0,5,0,1,12.08
+STU000202,Male,22,Tier 3,69.36,State,67.79,ICSE,Science,64.4,Science,0.0,,1,5,2,7.8,8.3,68.0,8.8,9,4,1,0,1,8.7
+STU000203,Male,25,Tier 1,77.67,State,74.57,State,Science,64.41,Business,75.17,Marketing & HR,1,5,0,5.1,2.4,58.9,3.1,13,2,2,0,1,13.79
+STU000204,Female,23,Tier 2,79.56,State,78.72,State,Science,73.62,Business,0.0,,3,3,1,6.4,7.4,55.2,5.3,0,0,4,0,1,10.1
+STU000205,Female,19,Tier 1,94.11,CBSE,88.21,State,Science,69.09,Engineering,0.0,,3,1,1,5.0,6.5,49.0,6.3,0,3,4,1,1,14.15
+STU000206,Male,24,Tier 2,69.11,State,61.74,State,Science,64.77,Engineering,0.0,,2,6,5,4.9,3.8,72.0,3.9,20,3,8,0,1,13.37
+STU000207,Male,20,Tier 1,74.26,State,68.91,CBSE,Commerce,66.09,Engineering,69.02,Finance & HR,2,4,5,7.5,10.0,37.8,9.7,0,0,1,1,1,15.13
+STU000208,Female,20,Tier 2,67.37,CBSE,62.46,CBSE,Commerce,63.94,Engineering,57.74,Marketing & HR,3,5,2,6.0,8.5,76.0,8.8,0,2,0,0,1,10.7
+STU000209,Male,21,Tier 1,75.45,CBSE,67.63,State,Science,52.07,Arts,70.84,Marketing & HR,1,8,3,5.7,6.7,52.6,6.2,34,0,0,0,1,13.25
+STU000210,Male,21,Tier 1,69.45,State,67.7,CBSE,Science,64.74,Engineering,0.0,,2,3,6,6.3,6.6,75.9,5.4,13,0,1,1,1,15.39
+STU000211,Male,23,Tier 2,75.46,State,74.51,CBSE,Commerce,81.49,Science,0.0,,2,4,0,7.0,8.1,67.7,6.8,28,0,5,0,1,13.55
+STU000212,Female,21,Tier 1,68.94,State,62.57,ICSE,Commerce,48.49,Engineering,54.65,Marketing & Finance,2,1,0,3.0,4.2,64.8,5.2,0,1,7,1,0,0.0
+STU000213,Female,21,Tier 2,68.2,ICSE,58.46,CBSE,Commerce,64.7,Arts,69.52,Marketing & HR,0,4,6,6.9,7.4,40.5,5.8,0,1,3,0,1,8.75
+STU000214,Male,20,Tier 2,66.65,CBSE,53.93,State,Science,50.07,Engineering,0.0,,2,6,3,3.6,5.2,62.8,4.6,0,0,4,1,1,8.7
+STU000215,Female,21,Tier 3,52.31,CBSE,48.48,State,Commerce,57.1,Science,0.0,,1,2,0,5.2,6.5,45.5,6.5,0,0,0,0,0,0.0
+STU000216,Male,24,Tier 2,85.61,CBSE,83.25,State,Commerce,60.13,Engineering,59.08,Marketing & HR,1,4,1,9.0,7.3,92.6,6.3,0,0,9,2,1,13.66
+STU000217,Male,22,Tier 3,69.37,State,85.35,CBSE,Science,80.01,Arts,0.0,,0,2,0,3.3,3.0,36.6,4.0,24,1,7,0,1,8.46
+STU000218,Female,22,Tier 3,83.36,State,70.68,State,Science,66.26,Engineering,74.54,Marketing & Finance,2,3,1,5.9,7.2,67.3,7.6,0,1,2,1,1,10.19
+STU000219,Female,21,Tier 2,47.17,CBSE,54.39,State,Commerce,63.2,Business,0.0,,1,0,2,6.8,10.0,47.4,9.6,0,0,3,0,0,0.0
+STU000220,Female,20,Tier 2,60.75,State,55.5,State,Commerce,46.7,Science,0.0,,2,0,3,7.7,7.9,63.6,7.7,2,1,2,0,1,8.66
+STU000221,Female,23,Tier 2,54.95,State,40.0,CBSE,Arts,45.0,Arts,0.0,,0,3,6,5.9,6.0,65.4,7.3,34,0,3,0,1,9.69
+STU000222,Female,24,Tier 2,62.31,ICSE,45.42,CBSE,Science,45.0,Other,0.0,,2,5,0,6.9,6.7,65.8,6.2,0,1,1,0,0,0.0
+STU000223,Male,19,Tier 1,88.59,CBSE,96.96,ICSE,Commerce,88.56,Business,0.0,,1,3,2,8.2,9.4,65.4,8.2,0,0,2,1,1,13.44
+STU000224,Male,22,Tier 3,70.12,ICSE,68.88,State,Science,59.52,Engineering,0.0,,0,2,3,6.8,6.6,62.5,5.4,13,0,0,1,1,10.24
+STU000225,Male,21,Tier 1,71.59,State,77.25,State,Science,66.06,Science,63.25,Finance & HR,1,5,1,5.4,4.9,68.6,5.9,0,0,3,0,0,0.0
+STU000226,Male,22,Tier 1,68.69,State,66.61,State,Science,75.94,Science,80.41,Marketing & HR,3,3,1,6.0,9.6,52.0,9.5,17,0,3,1,1,11.77
+STU000227,Female,21,Tier 2,73.75,State,60.87,State,Commerce,63.87,Engineering,63.97,Marketing & HR,4,4,2,1.2,1.4,32.7,1.0,7,0,7,2,1,10.16
+STU000228,Male,22,Tier 1,77.78,State,67.21,ICSE,Arts,76.38,Arts,0.0,,1,2,3,4.3,3.3,62.4,2.6,0,1,8,1,1,9.04
+STU000229,Female,20,Tier 3,76.36,State,69.26,State,Arts,66.66,Arts,0.0,,1,3,0,3.3,2.1,48.2,1.3,15,3,4,0,1,8.12
+STU000230,Female,23,Tier 3,69.59,State,67.22,State,Science,61.75,Engineering,0.0,,5,3,0,8.0,10.0,65.1,10.0,20,2,2,6,1,12.23
+STU000231,Female,21,Tier 1,77.75,CBSE,79.62,CBSE,Science,75.81,Engineering,63.05,Marketing & Finance,2,3,1,7.8,6.3,63.3,7.4,7,2,0,1,1,13.3
+STU000232,Male,21,Tier 3,67.41,CBSE,56.72,CBSE,Commerce,63.33,Engineering,0.0,,1,2,2,5.7,5.6,41.0,6.4,0,1,3,0,0,0.0
+STU000233,Female,21,Tier 3,81.84,State,68.8,ICSE,Science,49.19,Business,0.0,,2,2,1,9.7,10.0,67.2,7.9,0,1,5,2,1,8.85
+STU000234,Male,20,Tier 2,61.82,CBSE,54.3,ICSE,Commerce,61.26,Engineering,0.0,,4,3,2,7.7,4.9,79.7,4.1,0,0,6,2,1,11.31
+STU000235,Male,23,Tier 2,74.03,State,64.65,CBSE,Science,73.33,Arts,61.93,Finance & HR,0,4,0,9.3,10.0,51.4,10.0,17,1,4,0,1,9.76
+STU000236,Female,19,Tier 2,76.42,CBSE,68.64,State,Science,67.39,Other,0.0,,1,3,1,7.5,5.1,79.0,5.2,30,0,2,4,1,11.17
+STU000237,Male,24,Tier 2,53.89,State,44.89,CBSE,Science,45.0,Engineering,0.0,,0,5,0,9.7,9.2,49.4,7.9,0,2,3,2,0,0.0
+STU000238,Male,24,Tier 2,67.59,ICSE,58.95,State,Arts,54.37,Engineering,0.0,,2,5,4,6.8,10.0,42.3,8.5,0,3,5,0,1,9.64
+STU000239,Female,23,Tier 3,80.21,ICSE,80.71,State,Commerce,74.27,Business,78.23,Finance & HR,3,7,1,9.2,10.0,54.3,10.0,3,0,0,0,1,9.8
+STU000240,Male,24,Tier 2,62.13,State,60.25,CBSE,Science,67.87,Arts,56.77,Marketing & HR,1,5,2,5.5,8.8,80.9,7.6,3,0,4,0,1,8.17
+STU000241,Female,22,Tier 1,64.84,State,71.21,State,Commerce,73.68,Engineering,0.0,,1,6,2,7.3,10.0,47.0,9.6,18,2,1,1,1,15.66
+STU000242,Female,22,Tier 1,88.25,State,91.62,ICSE,Science,100.0,Business,0.0,,0,4,2,7.1,6.5,96.1,6.6,5,0,5,1,1,14.22
+STU000243,Female,22,Tier 1,61.9,State,54.2,CBSE,Science,59.09,Engineering,0.0,,5,5,1,7.0,7.1,49.3,7.1,0,1,1,0,1,12.32
+STU000244,Male,18,Tier 2,75.98,CBSE,83.73,CBSE,Science,92.07,Science,0.0,,5,5,2,3.8,6.0,57.4,6.1,12,1,2,0,1,14.03
+STU000245,Male,22,Tier 2,53.27,State,56.24,State,Commerce,51.55,Engineering,62.69,Finance & HR,3,3,1,6.6,9.1,35.8,10.0,35,1,2,1,1,13.37
+STU000246,Female,19,Tier 2,56.17,ICSE,59.12,ICSE,Commerce,60.27,Other,0.0,,4,8,2,4.0,3.6,72.8,3.7,0,0,2,0,1,9.47
+STU000247,Male,23,Tier 1,59.69,CBSE,49.97,ICSE,Science,48.94,Engineering,66.81,Marketing & Finance,1,5,1,6.3,9.5,40.3,7.1,0,5,0,2,0,0.0
+STU000248,Female,23,Tier 2,100.0,CBSE,100.0,State,Science,100.0,Engineering,64.8,Finance & HR,0,7,2,2.1,2.4,62.1,3.3,0,0,2,0,1,10.96
+STU000249,Female,20,Tier 2,71.95,State,82.73,State,Commerce,84.44,Business,84.35,Marketing & Finance,2,2,2,7.9,8.4,69.6,9.3,3,0,5,2,1,10.43
+STU000250,Female,22,Tier 1,59.06,CBSE,54.74,State,Commerce,58.46,Business,61.21,Marketing & HR,3,4,0,3.3,2.1,46.0,2.0,36,3,2,0,0,0.0
+STU000251,Male,22,Tier 2,71.58,State,73.35,State,Commerce,71.99,Arts,51.32,Marketing & Finance,2,1,1,8.9,10.0,46.2,9.5,0,3,7,3,1,9.89
+STU000252,Male,21,Tier 2,68.72,State,63.91,CBSE,Commerce,63.97,Science,0.0,,2,3,1,5.6,5.3,30.9,6.7,11,2,2,3,1,9.76
+STU000253,Female,19,Tier 1,70.08,CBSE,58.52,State,Arts,45.0,Business,75.99,Marketing & HR,0,3,1,8.3,9.2,69.4,9.9,0,0,4,4,1,9.3
+STU000254,Male,20,Tier 3,70.19,State,69.7,ICSE,Science,67.49,Business,58.26,Marketing & HR,2,4,2,6.5,6.6,41.9,5.3,28,1,4,0,1,11.8
+STU000255,Male,22,Tier 1,61.89,CBSE,61.07,State,Commerce,54.16,Other,0.0,,0,1,2,3.4,5.9,85.2,6.1,26,0,4,2,1,9.71
+STU000256,Female,22,Tier 1,100.0,State,100.0,ICSE,Arts,100.0,Business,73.65,Finance & HR,0,3,1,7.1,6.4,62.1,6.0,0,3,2,4,1,12.8
+STU000257,Female,19,Tier 1,82.37,State,76.3,CBSE,Arts,76.68,Other,0.0,,2,4,0,9.3,9.5,63.1,8.2,0,1,2,1,1,11.42
+STU000258,Female,21,Tier 3,61.23,ICSE,61.04,CBSE,Commerce,64.23,Engineering,0.0,,1,3,3,5.7,6.8,82.1,7.6,0,4,5,3,1,9.26
+STU000259,Female,23,Tier 1,87.63,State,100.0,CBSE,Science,88.7,Engineering,0.0,,1,4,0,6.8,9.8,76.1,8.8,0,0,2,0,1,12.75
+STU000260,Male,23,Tier 2,77.02,State,82.11,CBSE,Science,82.79,Business,0.0,,1,4,0,5.5,3.3,66.5,3.9,0,1,3,0,0,0.0
+STU000261,Female,22,Tier 3,72.78,State,74.29,State,Arts,76.54,Engineering,74.38,Marketing & Finance,2,4,5,7.4,4.4,62.3,5.7,0,2,5,1,1,11.29
+STU000262,Other,22,Tier 2,81.88,State,82.36,CBSE,Commerce,77.0,Engineering,0.0,,1,6,4,4.8,2.8,49.7,3.9,23,2,2,0,1,11.84
+STU000263,Male,22,Tier 2,77.1,CBSE,70.45,CBSE,Arts,63.28,Engineering,0.0,,0,2,2,9.2,9.5,48.2,9.1,31,0,3,0,1,12.5
+STU000264,Male,20,Tier 2,62.17,CBSE,77.71,ICSE,Science,95.49,Engineering,0.0,,1,3,3,3.7,1.9,35.9,1.0,16,1,0,1,1,10.69
+STU000265,Female,20,Tier 1,75.13,CBSE,78.77,ICSE,Commerce,75.54,Engineering,75.66,Finance & HR,0,1,5,9.3,9.5,67.1,9.6,22,1,7,4,1,18.63
+STU000266,Female,21,Tier 2,81.15,ICSE,94.79,State,Arts,79.18,Engineering,0.0,,3,7,1,5.1,6.7,79.5,6.1,0,1,4,0,1,13.7
+STU000267,Female,21,Tier 3,63.65,CBSE,67.89,State,Commerce,73.16,Science,65.17,Marketing & HR,5,3,4,7.6,5.7,22.3,5.1,35,1,2,1,1,13.85
+STU000268,Female,20,Tier 3,73.11,State,81.85,ICSE,Science,89.58,Other,71.16,Marketing & Finance,1,5,4,7.9,8.0,60.0,7.0,0,1,2,0,1,10.87
+STU000269,Male,22,Tier 1,48.21,ICSE,45.66,State,Commerce,58.13,Business,0.0,,3,5,3,5.3,3.9,39.0,5.0,15,1,0,1,1,10.63
+STU000270,Male,22,Tier 2,50.59,CBSE,42.98,CBSE,Science,45.0,Business,0.0,,0,3,7,7.0,9.5,64.3,8.9,6,4,7,3,0,0.0
+STU000271,Female,21,Tier 1,75.54,CBSE,73.87,ICSE,Arts,60.18,Engineering,66.66,Marketing & HR,1,6,2,6.6,8.3,54.9,7.5,7,2,3,1,1,12.37
+STU000272,Female,21,Tier 2,82.81,State,70.03,CBSE,Science,79.27,Business,75.59,Finance & HR,2,2,1,3.7,4.6,76.9,2.8,9,1,0,0,1,10.92
+STU000273,Female,21,Tier 2,67.98,ICSE,54.16,State,Commerce,54.08,Engineering,63.08,Marketing & Finance,3,6,2,4.4,6.5,52.1,7.4,23,3,4,2,1,10.51
+STU000274,Female,21,Tier 2,85.52,CBSE,81.83,CBSE,Science,86.16,Engineering,59.69,Marketing & Finance,1,0,0,7.7,7.1,75.0,6.0,30,0,4,0,1,15.4
+STU000275,Male,21,Tier 2,100.0,ICSE,100.0,CBSE,Arts,97.97,Engineering,0.0,,2,3,0,4.1,7.9,90.9,7.6,0,1,6,4,1,14.26
+STU000276,Male,21,Tier 2,68.25,State,65.05,CBSE,Science,59.66,Science,0.0,,0,5,2,3.0,4.0,71.0,3.9,5,0,3,1,1,8.02
+STU000277,Female,21,Tier 2,66.68,CBSE,67.72,State,Commerce,62.69,Other,58.68,Marketing & Finance,0,3,1,6.6,7.4,60.0,8.1,36,0,7,0,1,13.05
+STU000278,Female,21,Tier 1,40.0,ICSE,40.0,CBSE,Science,45.0,Engineering,0.0,,1,4,1,6.8,6.3,92.3,5.3,34,4,5,4,0,0.0
+STU000279,Female,22,Tier 2,80.5,ICSE,86.9,ICSE,Commerce,84.63,Science,0.0,,0,6,2,6.7,7.5,82.8,7.4,0,1,2,0,1,12.13
+STU000280,Female,21,Tier 1,68.08,State,54.0,CBSE,Science,55.35,Business,0.0,,0,6,2,7.1,9.1,78.4,8.4,0,1,1,0,1,9.89
+STU000281,Female,21,Tier 3,85.74,CBSE,70.53,CBSE,Commerce,51.72,Engineering,69.73,Finance & HR,1,0,1,6.0,4.8,60.7,5.6,6,1,2,1,0,0.0
+STU000282,Male,21,Tier 2,79.02,State,77.82,State,Science,80.45,Engineering,84.42,Marketing & HR,3,5,2,6.4,5.7,66.7,5.8,18,1,2,0,1,14.93
+STU000283,Male,20,Tier 2,69.64,ICSE,81.22,ICSE,Commerce,68.37,Engineering,0.0,,1,6,2,6.0,7.6,70.4,5.6,2,2,2,0,1,11.3
+STU000284,Male,22,Tier 3,72.62,State,59.54,CBSE,Arts,67.88,Arts,0.0,,2,6,1,4.4,5.6,67.2,5.6,0,1,1,0,1,6.23
+STU000285,Female,21,Tier 2,75.8,CBSE,88.13,State,Commerce,62.82,Other,67.66,Marketing & HR,0,1,0,6.8,8.9,56.5,10.0,23,0,1,0,1,12.04
+STU000286,Male,19,Tier 3,82.84,State,78.73,CBSE,Science,69.17,Other,50.0,Marketing & Finance,2,5,4,3.4,3.6,62.8,3.2,0,2,6,1,1,7.74
+STU000287,Male,22,Tier 3,77.74,State,79.95,ICSE,Science,65.82,Engineering,0.0,,0,3,1,7.0,7.2,73.0,6.9,20,2,3,1,1,10.8
+STU000288,Male,19,Tier 1,73.48,CBSE,68.36,State,Commerce,56.67,Business,65.21,Marketing & Finance,5,4,1,5.6,7.8,37.7,8.6,28,1,3,0,1,13.47
+STU000289,Male,21,Tier 2,63.45,State,68.94,ICSE,Science,60.56,Engineering,62.04,Marketing & Finance,4,3,0,4.0,3.5,56.7,2.0,17,0,2,1,0,0.0
+STU000290,Female,22,Tier 2,65.96,State,56.65,CBSE,Science,60.62,Engineering,0.0,,1,5,1,5.7,6.6,75.1,6.5,0,0,4,0,1,10.23
+STU000291,Male,26,Tier 2,59.25,State,43.2,State,Science,45.0,Business,0.0,,2,3,0,8.7,9.5,31.6,9.3,0,0,1,0,1,7.37
+STU000292,Male,21,Tier 2,40.0,State,53.88,State,Arts,45.0,Engineering,0.0,,1,3,3,8.7,9.2,52.5,8.8,2,3,1,3,1,9.6
+STU000293,Female,21,Tier 2,70.68,State,68.66,State,Science,75.83,Arts,60.07,Marketing & HR,4,7,0,8.7,10.0,41.6,10.0,32,3,0,0,1,13.12
+STU000294,Male,21,Tier 3,68.67,CBSE,65.8,State,Science,58.98,Other,60.47,Marketing & HR,1,5,0,4.7,3.2,70.0,3.6,1,0,6,5,0,0.0
+STU000295,Male,20,Tier 1,80.64,State,78.63,State,Commerce,68.78,Arts,54.59,Marketing & HR,2,1,2,5.4,4.6,53.0,5.9,22,2,0,0,1,11.72
+STU000296,Male,21,Tier 1,54.14,State,51.44,State,Science,45.0,Arts,0.0,,1,4,1,5.1,6.5,63.9,6.5,0,3,3,1,0,0.0
+STU000297,Female,23,Tier 3,62.6,State,61.03,CBSE,Science,63.0,Engineering,0.0,,2,3,2,7.3,8.2,91.4,8.7,0,0,6,0,1,10.35
+STU000298,Male,20,Tier 1,82.12,CBSE,62.44,CBSE,Commerce,66.19,Arts,0.0,,1,3,0,8.5,7.9,28.4,6.7,20,1,4,3,1,11.93
+STU000299,Female,22,Tier 2,63.61,CBSE,66.07,CBSE,Science,58.46,Business,0.0,,3,2,0,8.6,6.8,36.9,6.5,0,1,3,3,1,8.75
+STU000300,Male,22,Tier 1,89.56,ICSE,73.01,State,Science,50.39,Engineering,0.0,,0,4,3,7.8,7.6,65.0,6.5,0,1,2,3,1,11.21
+STU000301,Male,21,Tier 1,84.18,CBSE,82.72,State,Science,75.29,Engineering,62.33,Marketing & Finance,2,3,1,6.3,7.1,55.4,10.0,1,3,2,0,1,11.85
+STU000302,Male,22,Tier 1,92.16,State,97.39,CBSE,Commerce,96.08,Other,0.0,,0,1,2,6.8,6.1,90.4,6.2,24,3,1,0,1,17.41
+STU000303,Male,22,Tier 2,78.59,State,83.87,ICSE,Science,82.87,Other,57.84,Marketing & Finance,3,5,3,5.2,3.1,60.6,4.6,0,0,1,1,1,11.27
+STU000304,Female,21,Tier 3,85.86,State,91.0,CBSE,Science,76.67,Engineering,54.52,Marketing & HR,3,3,1,9.2,10.0,63.1,9.8,21,2,0,0,1,12.16
+STU000305,Female,22,Tier 2,78.41,CBSE,77.5,ICSE,Science,84.35,Engineering,0.0,,0,4,0,4.6,2.7,65.8,3.1,21,1,2,1,0,0.0
+STU000306,Female,23,Tier 2,65.0,CBSE,62.94,ICSE,Science,51.87,Arts,0.0,,2,1,1,7.4,3.6,73.6,4.6,9,0,5,0,1,10.28
+STU000307,Male,22,Tier 2,61.82,CBSE,64.31,CBSE,Science,58.35,Engineering,0.0,,1,2,2,5.7,5.6,61.4,6.9,35,0,3,1,1,13.21
+STU000308,Male,22,Tier 3,91.61,State,87.58,State,Science,85.86,Engineering,65.18,Finance & HR,2,1,7,7.1,8.8,58.7,7.1,36,0,4,2,1,14.47
+STU000309,Female,22,Tier 1,72.19,State,77.7,CBSE,Science,86.53,Business,83.65,Marketing & HR,3,4,0,5.7,5.4,62.9,6.0,0,1,2,0,1,13.76
+STU000310,Male,22,Tier 2,70.84,ICSE,55.81,CBSE,Science,45.0,Science,67.28,Finance & HR,1,2,7,6.0,7.6,58.0,8.0,14,0,7,2,1,11.39
+STU000311,Male,21,Tier 1,92.21,State,94.71,CBSE,Arts,84.62,Business,0.0,,3,4,1,8.9,8.1,57.2,7.0,21,3,0,0,1,17.22
+STU000312,Male,23,Tier 2,76.71,State,67.63,ICSE,Commerce,68.14,Science,0.0,,3,5,5,3.8,4.2,49.6,4.6,21,1,3,0,1,12.83
+STU000313,Male,24,Tier 1,70.41,CBSE,76.64,State,Science,65.65,Engineering,0.0,,0,2,2,6.1,2.6,40.9,3.2,11,0,1,0,1,11.79
+STU000314,Female,22,Tier 1,62.8,State,59.54,ICSE,Commerce,70.42,Engineering,0.0,,1,2,6,3.4,6.4,70.8,5.4,0,5,1,0,1,9.87
+STU000315,Female,23,Tier 1,79.68,CBSE,74.07,ICSE,Science,73.9,Science,69.04,Finance & HR,2,2,0,1.2,1.1,52.9,1.7,9,0,5,1,0,0.0
+STU000316,Female,22,Tier 2,73.14,ICSE,77.34,State,Commerce,64.54,Science,0.0,,5,4,2,4.4,4.8,33.6,4.5,22,1,0,0,1,14.27
+STU000317,Male,21,Tier 1,62.03,State,47.45,ICSE,Arts,45.0,Arts,0.0,,0,4,1,7.4,9.6,58.4,9.2,6,0,4,0,1,7.57
+STU000318,Male,21,Tier 1,93.05,CBSE,97.08,State,Commerce,91.0,Engineering,0.0,,0,2,0,7.3,10.0,54.4,10.0,14,1,1,0,1,13.64
+STU000319,Male,22,Tier 1,68.81,State,67.06,CBSE,Science,65.87,Engineering,69.03,Marketing & HR,1,2,4,7.4,7.2,58.4,7.2,34,1,2,0,1,17.09
+STU000320,Male,24,Tier 3,86.99,CBSE,82.25,State,Science,79.38,Engineering,0.0,,5,3,0,4.0,6.3,50.6,6.2,26,3,0,2,1,15.32
+STU000321,Male,22,Tier 3,74.64,State,72.02,State,Arts,73.35,Arts,50.0,Marketing & Finance,1,4,3,8.1,8.0,68.3,7.9,21,0,3,1,1,10.87
+STU000322,Female,21,Tier 3,92.7,CBSE,87.23,CBSE,Science,91.25,Engineering,0.0,,4,3,0,9.3,9.7,50.2,9.4,11,3,4,0,1,15.71
+STU000323,Female,20,Tier 1,57.63,CBSE,56.47,CBSE,Science,54.4,Other,0.0,,2,7,2,3.8,5.9,82.1,6.1,0,2,4,0,0,0.0
+STU000324,Male,22,Tier 2,72.12,CBSE,60.38,CBSE,Commerce,45.0,Science,0.0,,0,5,2,7.7,9.8,53.2,10.0,31,0,2,0,1,10.42
+STU000325,Female,22,Tier 3,77.46,ICSE,73.67,State,Science,59.5,Engineering,60.01,Marketing & HR,3,3,2,7.2,7.4,81.9,7.8,30,0,2,0,1,14.81
+STU000326,Female,24,Tier 1,83.48,State,74.64,State,Commerce,67.79,Other,0.0,,2,2,6,3.1,1.0,49.2,1.9,5,0,1,1,0,0.0
+STU000327,Female,21,Tier 2,54.25,CBSE,50.8,State,Science,56.8,Engineering,62.45,Marketing & Finance,1,5,3,5.9,4.8,72.5,5.1,34,4,2,1,1,11.8
+STU000328,Female,23,Tier 2,62.61,State,60.92,ICSE,Commerce,59.39,Arts,60.35,Marketing & Finance,2,1,2,6.1,4.9,51.1,5.8,26,1,0,0,1,9.49
+STU000329,Male,21,Tier 2,87.73,ICSE,87.77,State,Arts,76.22,Engineering,70.37,Marketing & HR,0,4,0,4.9,7.0,62.7,5.0,0,0,4,0,0,0.0
+STU000330,Male,20,Tier 2,61.58,CBSE,63.68,CBSE,Commerce,50.95,Business,58.62,Marketing & HR,1,6,7,2.7,1.1,20.6,1.0,0,1,5,1,1,8.19
+STU000331,Male,18,Tier 2,68.01,CBSE,68.63,CBSE,Arts,99.2,Business,63.72,Marketing & HR,0,3,2,6.2,7.5,30.2,7.4,7,1,3,1,1,9.37
+STU000332,Female,23,Tier 3,58.81,ICSE,57.22,CBSE,Arts,53.57,Business,0.0,,3,0,0,5.6,4.6,64.0,7.0,0,1,4,0,1,8.92
+STU000333,Male,21,Tier 2,70.75,CBSE,61.86,CBSE,Commerce,55.1,Science,54.33,Marketing & Finance,1,7,2,5.1,5.4,77.2,5.4,10,0,5,1,1,11.07
+STU000334,Male,21,Tier 2,71.59,CBSE,74.49,CBSE,Science,55.97,Engineering,0.0,,1,4,0,5.2,7.2,47.5,6.8,32,2,6,1,1,10.36
+STU000335,Male,21,Tier 2,59.31,State,56.09,State,Commerce,56.16,Business,0.0,,3,0,6,7.0,7.5,87.1,6.5,0,0,1,0,1,12.03
+STU000336,Male,22,Tier 2,70.94,CBSE,57.06,ICSE,Commerce,55.38,Other,0.0,,0,4,1,6.1,7.8,66.5,8.8,0,0,3,2,1,8.18
+STU000337,Female,21,Tier 1,42.68,State,40.0,State,Science,45.0,Business,70.87,Marketing & Finance,2,4,2,6.9,6.6,34.0,5.1,0,4,4,0,1,7.76
+STU000338,Female,21,Tier 1,62.28,State,72.64,CBSE,Arts,72.03,Business,68.15,Marketing & Finance,0,5,2,1.7,2.9,42.1,3.3,31,1,4,3,0,0.0
+STU000339,Male,20,Tier 2,52.82,State,56.39,CBSE,Science,46.96,Arts,0.0,,0,4,5,4.8,5.9,65.7,4.7,11,1,4,0,1,9.19
+STU000340,Male,22,Tier 1,90.23,State,86.93,State,Commerce,96.49,Engineering,0.0,,1,2,0,2.7,6.0,73.9,6.8,31,2,4,1,1,17.29
+STU000341,Male,25,Tier 1,83.84,ICSE,88.25,CBSE,Commerce,88.49,Engineering,50.0,Finance & HR,3,3,1,10.0,10.0,100.0,9.3,22,0,9,0,1,18.7
+STU000342,Male,22,Tier 3,67.03,State,71.26,CBSE,Commerce,73.44,Science,0.0,,2,2,5,6.5,7.0,60.7,8.1,0,2,5,1,1,8.5
+STU000343,Male,24,Tier 3,71.19,State,76.95,CBSE,Science,81.94,Business,54.66,Finance & HR,1,3,4,3.7,5.7,72.3,4.8,34,0,1,0,1,13.4
+STU000344,Male,23,Tier 2,75.02,State,75.03,State,Commerce,76.17,Engineering,0.0,,2,0,0,7.7,7.2,86.2,6.2,0,3,2,4,0,0.0
+STU000345,Male,20,Tier 1,48.08,State,40.0,State,Science,50.89,Arts,0.0,,2,6,0,6.9,6.2,39.7,5.6,29,1,3,1,0,0.0
+STU000346,Female,23,Tier 3,87.38,State,80.63,CBSE,Commerce,64.66,Engineering,0.0,,2,3,2,4.5,4.4,43.1,3.9,0,2,5,5,0,0.0
+STU000347,Female,18,Tier 2,64.32,CBSE,70.44,ICSE,Science,62.56,Engineering,65.2,Marketing & HR,4,7,2,8.0,6.9,74.1,9.7,0,1,5,1,1,13.54
+STU000348,Male,21,Tier 3,68.83,ICSE,69.69,CBSE,Arts,78.47,Science,0.0,,1,3,0,7.9,8.7,57.4,8.9,0,0,3,0,1,9.77
+STU000349,Male,22,Tier 2,73.53,State,74.49,State,Science,63.74,Arts,0.0,,2,1,3,9.0,10.0,80.1,10.0,15,1,9,0,1,11.7
+STU000350,Female,22,Tier 3,64.26,CBSE,69.54,State,Science,60.26,Business,0.0,,1,2,0,5.3,4.3,63.5,4.3,0,0,6,1,0,0.0
+STU000351,Male,22,Tier 3,57.61,State,62.87,State,Science,61.07,Business,73.49,Marketing & HR,1,1,2,6.2,5.7,61.0,6.3,4,0,3,1,1,7.84
+STU000352,Female,21,Tier 2,62.2,State,73.83,State,Commerce,73.82,Arts,0.0,,3,5,2,8.0,7.6,71.5,8.5,0,0,1,1,1,10.88
+STU000353,Female,23,Tier 3,65.28,State,58.73,State,Science,55.75,Science,0.0,,1,8,3,2.2,2.2,47.8,3.4,0,2,0,3,1,7.26
+STU000354,Male,20,Tier 2,63.16,CBSE,73.45,ICSE,Arts,72.96,Engineering,0.0,,0,2,1,7.3,6.2,72.5,8.1,0,1,4,0,1,11.12
+STU000355,Male,25,Tier 3,71.42,State,86.57,CBSE,Science,89.28,Engineering,0.0,,1,2,0,7.3,6.4,60.8,6.0,0,0,4,0,1,11.62
+STU000356,Female,25,Tier 1,73.85,CBSE,72.98,CBSE,Science,88.04,Arts,69.27,Finance & HR,5,4,0,7.2,9.1,60.9,8.8,0,3,1,0,1,13.22
+STU000357,Male,22,Tier 3,85.32,State,70.96,ICSE,Commerce,81.86,Science,0.0,,1,6,3,7.2,8.5,27.9,8.4,22,0,0,1,1,11.94
+STU000358,Female,22,Tier 2,68.35,CBSE,53.06,ICSE,Science,47.43,Business,0.0,,1,3,2,5.6,6.8,37.5,4.8,2,0,1,0,1,7.27
+STU000359,Female,25,Tier 2,88.11,State,91.78,ICSE,Arts,81.74,Engineering,0.0,,1,3,3,4.9,7.6,64.7,8.4,8,0,0,0,1,13.11
+STU000360,Female,21,Tier 1,62.84,State,60.92,State,Science,66.67,Engineering,0.0,,3,2,1,1.8,1.0,100.0,1.4,0,1,1,0,0,0.0
+STU000361,Male,22,Tier 2,57.81,CBSE,58.05,State,Commerce,55.58,Engineering,0.0,,0,1,2,4.4,5.4,51.4,5.0,0,0,4,0,1,8.42
+STU000362,Female,21,Tier 2,83.16,CBSE,85.5,State,Science,74.61,Engineering,0.0,,2,3,5,6.5,6.4,53.8,4.9,0,0,1,0,1,12.57
+STU000363,Male,20,Tier 3,56.7,State,50.46,CBSE,Commerce,53.65,Arts,0.0,,3,3,4,3.0,4.0,58.4,2.8,0,1,2,0,0,0.0
+STU000364,Male,20,Tier 3,63.38,ICSE,57.04,State,Commerce,56.3,Other,66.78,Finance & HR,4,6,5,3.5,6.6,53.7,8.1,0,1,0,0,1,9.31
+STU000365,Female,22,Tier 1,100.0,State,97.54,CBSE,Science,93.89,Engineering,0.0,,2,7,3,5.2,5.4,42.4,4.6,0,2,2,2,1,13.12
+STU000366,Male,21,Tier 3,83.64,State,75.83,State,Arts,86.77,Science,0.0,,3,2,2,5.4,7.1,68.7,9.2,0,4,2,3,1,10.75
+STU000367,Female,22,Tier 1,93.52,ICSE,91.24,ICSE,Arts,94.9,Engineering,0.0,,0,4,5,8.8,10.0,57.3,9.0,0,0,3,1,1,16.0
+STU000368,Female,21,Tier 2,77.44,State,90.84,State,Science,79.06,Engineering,70.0,Finance & HR,4,4,3,6.1,7.0,58.6,6.5,31,0,4,4,1,16.85
+STU000369,Male,21,Tier 3,68.98,State,60.09,ICSE,Commerce,66.45,Science,0.0,,2,2,2,8.0,6.6,68.2,7.0,0,0,4,0,1,9.82
+STU000370,Male,22,Tier 3,71.9,CBSE,58.07,CBSE,Science,63.72,Engineering,0.0,,1,1,0,4.4,5.1,67.2,5.1,22,1,2,1,1,10.74
+STU000371,Male,22,Tier 1,86.67,State,91.45,State,Arts,96.95,Business,73.28,Marketing & HR,1,0,7,9.2,9.9,65.3,10.0,10,3,2,2,1,15.36
+STU000372,Male,23,Tier 1,56.47,State,58.36,CBSE,Science,68.5,Science,0.0,,0,3,1,6.7,6.8,46.0,6.9,5,0,0,4,0,0.0
+STU000373,Male,22,Tier 1,74.14,CBSE,78.83,State,Science,73.35,Business,0.0,,1,3,2,7.2,7.9,68.5,7.2,0,0,3,1,1,12.54
+STU000374,Female,20,Tier 3,55.92,State,55.06,CBSE,Commerce,52.43,Business,61.31,Finance & HR,0,2,2,10.0,10.0,43.4,9.5,0,2,4,0,1,8.7
+STU000375,Male,23,Tier 2,73.01,ICSE,82.66,State,Science,54.42,Engineering,0.0,,0,3,4,8.8,8.1,42.7,7.2,8,1,3,1,1,12.14
+STU000376,Male,21,Tier 2,62.18,CBSE,52.5,ICSE,Science,45.0,Engineering,0.0,,0,3,5,7.7,4.3,72.3,2.6,28,1,5,0,1,13.3
+STU000377,Female,23,Tier 3,70.97,ICSE,81.71,CBSE,Science,82.84,Engineering,0.0,,2,1,3,7.3,6.8,55.5,6.9,0,2,3,0,1,9.64
+STU000378,Male,21,Tier 2,92.67,State,88.92,State,Science,85.98,Business,0.0,,5,3,1,4.8,5.9,85.2,5.0,0,0,3,2,1,14.01
+STU000379,Female,22,Tier 3,57.09,CBSE,48.95,ICSE,Arts,45.0,Engineering,0.0,,4,0,3,5.8,5.9,61.0,4.0,0,0,5,0,1,8.57
+STU000380,Male,20,Tier 3,58.32,ICSE,72.6,CBSE,Science,71.97,Engineering,0.0,,0,2,1,4.3,6.1,43.0,6.1,23,1,1,1,0,0.0
+STU000381,Male,20,Tier 2,68.39,CBSE,56.63,State,Commerce,60.99,Other,56.02,Finance & HR,5,2,5,2.7,2.1,67.3,1.0,16,3,3,7,0,0.0
+STU000382,Female,26,Tier 3,84.45,CBSE,88.21,CBSE,Commerce,81.71,Engineering,72.5,Marketing & HR,1,2,0,3.9,4.6,89.6,3.2,0,1,5,4,1,9.83
+STU000383,Female,18,Tier 3,70.71,CBSE,79.61,State,Science,74.28,Business,0.0,,1,4,4,7.9,8.0,97.2,6.9,0,1,2,0,1,11.58
+STU000384,Female,22,Tier 3,66.6,State,70.25,CBSE,Science,66.32,Business,0.0,,2,6,4,5.8,3.5,65.1,4.7,23,2,3,0,1,11.76
+STU000385,Female,18,Tier 2,90.88,State,97.72,State,Science,100.0,Business,0.0,,0,5,1,6.4,5.6,52.6,5.5,1,2,1,4,1,9.98
+STU000386,Female,22,Tier 1,66.62,State,72.14,ICSE,Science,80.21,Science,0.0,,1,4,0,7.8,7.4,75.0,7.8,5,2,4,1,1,12.17
+STU000387,Male,20,Tier 1,57.8,CBSE,55.75,CBSE,Arts,45.97,Engineering,0.0,,3,3,2,2.0,4.2,73.6,6.6,28,1,6,3,0,0.0
+STU000388,Male,23,Tier 3,60.2,CBSE,77.72,ICSE,Science,69.75,Other,59.93,Marketing & HR,2,2,2,6.2,7.8,83.3,7.9,0,0,7,5,1,8.25
+STU000389,Female,21,Tier 3,75.33,CBSE,77.35,ICSE,Science,84.56,Business,0.0,,0,3,1,5.9,5.7,69.4,6.3,0,3,3,0,1,9.93
+STU000390,Female,21,Tier 2,68.26,CBSE,67.01,State,Science,82.25,Other,68.62,Marketing & Finance,2,4,4,6.8,7.5,47.3,8.4,35,0,6,0,1,15.2
+STU000391,Other,21,Tier 1,93.02,State,96.08,ICSE,Commerce,98.68,Other,50.0,Finance & HR,2,2,0,6.6,7.3,73.1,6.7,20,1,0,0,1,13.92
+STU000392,Male,20,Tier 3,49.54,CBSE,70.27,CBSE,Science,76.9,Arts,0.0,,1,4,3,6.7,8.8,66.2,8.7,0,0,4,0,1,8.35
+STU000393,Male,21,Tier 2,84.11,CBSE,90.5,State,Commerce,89.87,Arts,0.0,,1,6,1,4.4,4.9,40.2,5.8,0,1,3,2,0,0.0
+STU000394,Female,21,Tier 1,58.48,State,64.56,CBSE,Commerce,52.36,Science,67.2,Marketing & Finance,0,2,2,2.6,1.8,38.5,3.1,28,0,6,0,1,9.87
+STU000395,Male,22,Tier 2,78.04,CBSE,83.91,CBSE,Commerce,77.29,Engineering,0.0,,1,0,5,6.1,8.0,68.8,8.5,8,2,3,0,1,12.11
+STU000396,Female,22,Tier 1,83.43,State,78.77,CBSE,Science,74.66,Engineering,0.0,,0,5,1,6.6,6.7,34.0,7.7,27,0,1,2,0,0.0
+STU000397,Female,20,Tier 1,84.63,CBSE,90.49,CBSE,Commerce,93.23,Engineering,0.0,,0,3,0,7.0,10.0,70.4,9.1,7,2,3,0,1,12.99
+STU000398,Male,21,Tier 1,79.28,CBSE,72.4,ICSE,Commerce,69.85,Engineering,0.0,,3,4,0,2.0,4.7,87.1,4.8,6,0,2,0,1,13.83
+STU000399,Female,22,Tier 1,71.16,State,82.55,State,Commerce,76.43,Business,0.0,,2,2,4,7.3,9.2,26.7,8.8,25,3,5,2,1,16.98
+STU000400,Female,21,Tier 1,75.3,CBSE,80.43,ICSE,Commerce,79.49,Engineering,0.0,,2,5,3,8.6,9.9,39.0,9.5,0,1,3,0,1,15.06
+STU000401,Male,20,Tier 1,60.88,CBSE,68.09,CBSE,Arts,73.48,Engineering,0.0,,4,5,0,7.1,7.8,58.3,7.4,33,1,3,2,1,16.92
+STU000402,Female,22,Tier 2,40.0,CBSE,40.0,CBSE,Science,45.0,Engineering,0.0,,1,4,2,6.4,5.7,48.3,4.7,3,0,5,3,0,0.0
+STU000403,Male,22,Tier 1,78.45,CBSE,77.11,State,Science,67.18,Science,56.67,Marketing & Finance,0,4,3,2.8,1.8,61.8,1.7,0,0,7,0,1,10.24
+STU000404,Female,22,Tier 1,62.83,CBSE,51.89,State,Arts,51.44,Business,0.0,,2,0,0,6.3,5.4,70.9,6.3,2,3,1,0,1,8.91
+STU000405,Male,21,Tier 1,64.0,State,65.88,CBSE,Science,64.08,Other,0.0,,3,3,3,3.5,3.4,75.1,2.6,34,1,3,4,1,12.89
+STU000406,Female,20,Tier 2,77.23,CBSE,75.83,CBSE,Commerce,85.77,Business,0.0,,2,2,0,4.5,5.2,46.3,4.4,7,0,4,1,1,12.19
+STU000407,Male,24,Tier 3,63.01,ICSE,78.35,CBSE,Commerce,74.0,Other,58.29,Marketing & Finance,4,4,2,3.4,4.9,60.9,5.9,5,4,5,1,0,0.0
+STU000408,Male,22,Tier 1,66.08,CBSE,58.74,State,Commerce,56.62,Engineering,59.8,Marketing & HR,0,4,3,5.8,9.0,65.4,10.0,12,0,1,0,1,12.71
+STU000409,Female,24,Tier 3,85.81,CBSE,86.65,State,Science,85.82,Engineering,0.0,,2,0,1,2.9,6.1,71.9,6.4,0,1,1,1,1,10.75
+STU000410,Male,20,Tier 3,94.62,State,77.6,CBSE,Science,80.36,Science,59.87,Marketing & HR,1,0,5,1.7,2.9,45.8,2.0,0,1,3,0,0,0.0
+STU000411,Male,22,Tier 2,88.87,State,96.83,CBSE,Science,98.41,Engineering,0.0,,1,3,0,3.8,5.6,81.8,4.7,6,1,5,3,1,13.22
+STU000412,Female,20,Tier 3,78.86,ICSE,69.93,State,Commerce,74.61,Science,61.36,Finance & HR,2,5,4,3.7,2.1,68.2,2.4,19,0,2,2,0,0.0
+STU000413,Female,23,Tier 1,75.68,State,67.42,State,Science,64.09,Engineering,0.0,,1,5,1,3.5,4.5,38.3,6.1,0,0,2,0,0,0.0
+STU000414,Female,21,Tier 1,84.19,CBSE,72.12,CBSE,Science,66.82,Engineering,55.84,Marketing & Finance,1,6,2,6.0,5.4,38.4,5.5,0,0,2,0,0,0.0
+STU000415,Female,22,Tier 3,76.72,State,78.33,State,Commerce,65.73,Arts,56.88,Marketing & Finance,0,2,1,6.5,6.5,78.3,6.3,0,0,5,0,1,7.1
+STU000416,Male,24,Tier 1,68.57,CBSE,78.06,CBSE,Science,82.51,Engineering,0.0,,3,3,4,6.8,6.5,90.6,5.2,8,0,0,8,1,15.73
+STU000417,Male,21,Tier 3,64.67,State,68.5,State,Commerce,80.49,Engineering,0.0,,2,1,1,8.9,9.3,34.7,8.3,0,0,6,1,1,11.11
+STU000418,Male,22,Tier 3,80.63,State,83.53,State,Science,88.0,Business,0.0,,0,3,1,6.6,8.9,51.0,7.9,19,1,4,1,1,10.88
+STU000419,Female,20,Tier 1,69.66,ICSE,69.65,CBSE,Commerce,63.76,Business,0.0,,1,4,1,6.0,6.7,41.3,5.2,25,1,1,1,1,13.66
+STU000420,Female,21,Tier 3,72.24,State,85.58,State,Commerce,81.4,Engineering,68.17,Marketing & HR,2,2,2,4.6,6.8,60.6,5.2,0,0,5,1,1,9.73
+STU000421,Female,20,Tier 2,58.81,CBSE,69.27,CBSE,Arts,82.04,Science,0.0,,1,2,0,4.7,7.3,21.4,8.4,15,1,2,2,1,8.12
+STU000422,Female,20,Tier 2,95.34,State,87.66,CBSE,Commerce,77.27,Business,0.0,,0,3,0,9.0,10.0,57.3,10.0,0,0,7,1,1,12.68
+STU000423,Male,22,Tier 1,78.16,ICSE,65.28,State,Commerce,58.91,Business,0.0,,0,3,3,5.2,4.3,54.4,5.4,0,0,4,0,1,9.45
+STU000424,Male,21,Tier 3,65.75,CBSE,63.22,ICSE,Arts,59.57,Science,0.0,,1,4,2,8.2,7.8,50.0,8.1,0,2,1,7,1,6.99
+STU000425,Male,21,Tier 2,75.91,State,62.09,State,Science,73.39,Engineering,0.0,,3,3,4,3.5,5.7,67.0,5.5,0,1,4,2,1,12.41
+STU000426,Male,23,Tier 3,73.9,State,70.3,CBSE,Commerce,74.81,Science,50.9,Marketing & Finance,4,7,1,3.9,5.0,46.5,3.8,7,0,7,2,1,9.65
+STU000427,Male,21,Tier 2,91.18,State,92.87,CBSE,Science,80.49,Engineering,69.25,Marketing & HR,0,1,7,5.4,4.7,17.9,5.3,15,0,3,0,1,12.1
+STU000428,Female,21,Tier 2,67.91,State,61.01,State,Science,73.17,Science,54.14,Finance & HR,1,1,0,6.0,7.4,63.5,8.5,17,0,3,0,1,11.65
+STU000429,Male,23,Tier 2,70.54,ICSE,62.44,State,Commerce,64.05,Other,0.0,,0,7,3,5.9,8.0,76.5,7.6,9,0,3,1,1,10.15
+STU000430,Male,21,Tier 3,68.18,CBSE,53.84,CBSE,Science,48.58,Engineering,0.0,,3,6,3,5.5,8.0,55.3,8.5,11,0,3,0,1,8.69
+STU000431,Male,23,Tier 2,42.88,ICSE,46.62,ICSE,Science,45.0,Other,0.0,,4,3,2,5.6,6.9,59.7,7.1,0,1,2,0,1,9.38
+STU000432,Female,21,Tier 3,78.73,State,78.97,State,Commerce,75.88,Science,0.0,,0,2,6,3.5,5.0,40.3,3.5,0,0,2,3,1,7.58
+STU000433,Female,25,Tier 3,96.39,CBSE,100.0,State,Science,97.22,Science,55.3,Finance & HR,1,2,2,8.4,9.5,49.3,10.0,34,0,3,5,1,14.4
+STU000434,Male,24,Tier 1,60.92,State,49.05,CBSE,Arts,45.0,Engineering,79.21,Finance & HR,2,1,0,8.3,8.0,26.5,7.9,0,0,0,4,1,10.87
+STU000435,Male,23,Tier 2,71.1,CBSE,70.22,State,Science,66.2,Arts,0.0,,1,5,1,7.8,8.5,75.4,7.9,0,2,6,7,0,0.0
+STU000436,Female,20,Tier 1,85.42,CBSE,83.91,CBSE,Science,86.61,Business,81.76,Marketing & HR,1,6,3,6.3,6.3,46.8,6.4,2,3,4,0,1,12.08
+STU000437,Male,22,Tier 3,74.38,State,68.93,State,Commerce,76.41,Engineering,0.0,,2,3,1,6.3,6.4,60.0,7.9,0,2,5,2,1,9.06
+STU000438,Female,23,Tier 2,83.11,State,92.05,CBSE,Science,100.0,Engineering,0.0,,3,3,1,6.7,4.3,48.6,4.1,0,0,4,0,1,12.97
+STU000439,Female,21,Tier 3,79.93,CBSE,94.68,CBSE,Science,100.0,Business,0.0,,3,2,2,8.3,10.0,64.8,9.3,11,0,0,0,1,11.65
+STU000440,Male,20,Tier 1,80.41,State,82.49,CBSE,Science,97.73,Business,0.0,,2,3,1,4.3,4.8,63.1,3.8,33,0,3,1,1,17.95
+STU000441,Male,21,Tier 3,64.58,State,68.84,CBSE,Science,63.7,Other,0.0,,1,4,1,3.4,2.8,55.6,3.2,15,3,4,0,1,8.04
+STU000442,Other,22,Tier 3,61.18,State,69.04,State,Commerce,71.9,Other,65.39,Finance & HR,1,3,5,4.3,3.5,37.9,3.9,5,0,4,1,1,8.63
+STU000443,Male,21,Tier 1,67.89,State,60.77,CBSE,Science,63.26,Other,0.0,,0,0,1,3.8,3.2,48.6,2.9,34,0,2,2,0,0.0
+STU000444,Male,22,Tier 3,60.41,State,51.7,State,Science,60.96,Engineering,56.19,Finance & HR,3,2,0,8.5,8.0,97.1,9.4,20,0,3,0,1,13.37
+STU000445,Female,21,Tier 2,67.99,State,78.73,State,Commerce,66.05,Business,82.3,Marketing & Finance,2,3,1,8.9,10.0,67.7,10.0,0,0,3,0,1,11.45
+STU000446,Female,21,Tier 1,67.32,CBSE,63.81,State,Science,58.03,Engineering,50.28,Marketing & HR,3,3,0,6.1,6.1,54.6,5.8,0,3,0,1,0,0.0
+STU000447,Other,22,Tier 3,72.6,State,65.52,CBSE,Science,74.26,Engineering,0.0,,0,5,1,5.2,4.2,52.3,3.7,0,3,0,0,0,0.0
+STU000448,Female,20,Tier 3,87.66,State,80.64,State,Science,87.64,Science,76.77,Finance & HR,2,3,1,4.5,6.5,44.2,6.7,27,0,1,0,1,10.01
+STU000449,Male,22,Tier 1,67.04,State,75.42,CBSE,Science,49.13,Other,63.21,Marketing & HR,4,3,4,6.6,5.0,74.6,4.3,0,4,1,1,1,14.11
+STU000450,Male,25,Tier 3,58.74,State,57.12,CBSE,Science,61.79,Other,65.56,Marketing & HR,1,6,0,2.2,4.7,74.8,5.5,0,0,2,4,0,0.0
+STU000451,Female,22,Tier 2,58.75,State,63.41,State,Science,69.71,Science,76.39,Finance & HR,2,9,1,5.7,5.5,69.1,6.2,17,3,4,4,1,9.22
+STU000452,Female,21,Tier 2,87.45,CBSE,73.56,CBSE,Commerce,83.9,Business,59.72,Finance & HR,1,1,8,3.7,3.3,51.3,5.9,29,1,8,0,1,13.25
+STU000453,Male,24,Tier 2,93.08,ICSE,100.0,CBSE,Commerce,92.22,Arts,67.86,Finance & HR,1,3,7,8.9,10.0,32.2,10.0,4,1,6,0,1,12.11
+STU000454,Female,22,Tier 2,67.51,ICSE,64.8,State,Commerce,70.04,Business,0.0,,4,3,1,5.0,3.2,54.2,3.0,15,1,1,0,1,11.03
+STU000455,Male,22,Tier 2,74.93,CBSE,78.12,State,Commerce,70.37,Science,0.0,,1,5,2,6.3,6.4,57.9,7.5,1,1,1,0,1,9.9
+STU000456,Male,21,Tier 3,95.29,ICSE,86.93,State,Science,88.82,Business,70.45,Marketing & Finance,1,3,1,4.3,5.6,81.5,7.0,6,4,2,0,1,9.88
+STU000457,Male,19,Tier 2,59.94,State,64.93,CBSE,Arts,64.57,Business,0.0,,3,3,6,5.4,6.6,57.7,6.3,0,1,2,0,1,9.36
+STU000458,Male,21,Tier 2,86.79,State,80.35,State,Commerce,84.96,Arts,0.0,,3,3,3,4.2,5.6,71.7,5.0,0,3,4,1,1,11.15
+STU000459,Male,23,Tier 2,71.54,State,79.83,State,Commerce,76.33,Science,0.0,,0,3,0,8.7,9.4,45.4,10.0,31,2,4,1,1,10.81
+STU000460,Male,21,Tier 2,75.36,CBSE,78.34,State,Science,72.92,Science,0.0,,1,3,1,8.3,7.9,59.4,8.8,0,2,2,1,1,9.44
+STU000461,Male,21,Tier 2,61.01,State,54.71,CBSE,Science,60.51,Engineering,0.0,,2,2,2,3.6,5.7,55.7,7.4,34,3,2,0,1,12.65
+STU000462,Female,22,Tier 1,60.66,CBSE,74.27,State,Science,57.81,Business,0.0,,0,3,2,4.1,2.5,88.5,2.1,19,1,3,0,1,12.0
+STU000463,Female,21,Tier 3,65.34,CBSE,50.28,State,Arts,52.9,Science,0.0,,2,4,1,4.9,5.5,79.0,4.8,13,3,4,3,1,9.7
+STU000464,Female,23,Tier 2,67.67,State,70.94,CBSE,Commerce,61.07,Business,0.0,,1,3,0,5.7,4.0,48.2,5.1,17,0,2,0,1,11.21
+STU000465,Female,23,Tier 2,69.88,State,61.75,State,Arts,67.24,Engineering,69.98,Marketing & Finance,2,3,6,7.8,9.9,47.3,9.9,0,1,5,2,1,10.04
+STU000466,Male,19,Tier 2,62.19,State,72.34,State,Arts,58.97,Other,0.0,,3,2,3,8.7,10.0,80.5,8.2,0,4,2,1,1,10.44
+STU000467,Male,22,Tier 3,58.63,State,55.33,State,Science,45.0,Engineering,0.0,,1,3,1,4.9,6.2,55.8,5.4,16,0,8,0,1,8.87
+STU000468,Female,21,Tier 2,78.06,State,75.36,ICSE,Arts,68.85,Business,0.0,,0,6,0,7.5,8.2,93.2,6.9,29,4,6,0,1,14.54
+STU000469,Male,22,Tier 2,55.36,State,53.26,State,Science,63.42,Engineering,0.0,,1,3,2,8.2,8.4,60.6,7.9,3,0,3,0,1,9.98
+STU000470,Female,22,Tier 2,100.0,State,100.0,ICSE,Commerce,100.0,Business,0.0,,1,6,2,10.0,10.0,100.0,9.8,0,0,4,1,1,16.49
+STU000471,Male,18,Tier 3,74.65,ICSE,96.97,CBSE,Science,84.94,Other,0.0,,3,3,0,1.1,1.0,62.3,1.5,21,1,7,0,1,10.54
+STU000472,Female,22,Tier 1,85.03,CBSE,94.94,State,Science,80.14,Arts,0.0,,2,3,2,9.9,10.0,69.0,9.1,0,0,0,3,1,12.53
+STU000473,Male,20,Tier 2,73.59,ICSE,73.62,ICSE,Science,56.38,Science,0.0,,0,2,1,4.6,7.5,47.5,7.4,3,1,2,0,1,8.21
+STU000474,Female,22,Tier 1,63.2,ICSE,45.53,State,Science,58.33,Other,59.31,Finance & HR,2,4,7,3.5,3.2,77.1,4.5,18,1,2,2,0,0.0
+STU000475,Male,23,Tier 2,61.78,CBSE,56.32,ICSE,Science,47.72,Business,0.0,,0,3,5,10.0,10.0,84.8,8.3,13,2,2,4,1,12.68
+STU000476,Other,20,Tier 3,82.79,CBSE,77.9,CBSE,Commerce,85.48,Other,0.0,,0,8,0,1.8,2.8,49.7,4.1,32,0,2,2,0,0.0
+STU000477,Male,21,Tier 3,60.79,CBSE,57.04,State,Science,60.41,Business,0.0,,1,4,1,8.1,7.1,94.9,6.9,0,0,3,1,1,7.71
+STU000478,Female,19,Tier 1,81.27,ICSE,86.65,CBSE,Commerce,67.34,Engineering,0.0,,3,3,3,8.2,7.1,72.7,6.9,23,4,4,0,1,20.33
+STU000479,Female,21,Tier 2,66.34,State,76.68,ICSE,Science,68.3,Other,53.77,Marketing & HR,2,3,6,6.9,6.6,80.2,6.6,0,3,4,1,1,12.45
+STU000480,Male,23,Tier 1,61.7,State,67.17,State,Commerce,54.86,Engineering,0.0,,2,1,6,5.8,4.5,62.5,4.4,0,1,0,1,1,11.67
+STU000481,Female,22,Tier 1,80.92,CBSE,73.56,CBSE,Science,72.34,Engineering,0.0,,2,4,1,4.3,5.0,63.3,4.3,23,0,2,3,1,16.38
+STU000482,Female,21,Tier 2,73.03,CBSE,63.36,CBSE,Science,52.47,Engineering,65.57,Finance & HR,1,4,1,3.5,4.2,47.3,3.7,18,0,1,2,1,10.09
+STU000483,Male,24,Tier 1,83.44,State,89.57,State,Commerce,76.87,Business,52.9,Finance & HR,3,3,0,7.9,7.3,50.9,7.8,19,0,4,0,1,17.12
+STU000484,Female,22,Tier 2,79.08,ICSE,77.5,State,Commerce,80.4,Engineering,50.0,Finance & HR,1,6,0,7.0,6.0,52.9,6.5,9,0,1,2,1,10.17
+STU000485,Female,25,Tier 3,79.5,ICSE,76.89,ICSE,Science,69.45,Engineering,0.0,,1,3,2,1.3,1.8,69.1,1.5,21,1,1,1,0,0.0
+STU000486,Female,22,Tier 2,46.72,State,45.44,ICSE,Arts,45.0,Business,83.16,Marketing & Finance,0,5,3,8.9,9.3,99.2,9.1,32,1,0,0,1,12.89
+STU000487,Male,24,Tier 2,75.58,CBSE,83.4,CBSE,Science,78.76,Engineering,53.11,Marketing & Finance,3,3,2,8.7,10.0,41.5,10.0,0,0,3,3,1,13.53
+STU000488,Male,22,Tier 3,77.16,ICSE,82.8,State,Commerce,74.07,Engineering,0.0,,2,2,1,6.7,7.8,83.4,6.9,0,2,0,2,1,9.86
+STU000489,Female,25,Tier 3,100.0,CBSE,98.38,State,Science,100.0,Business,90.99,Marketing & Finance,5,8,1,10.0,10.0,72.1,10.0,0,0,0,1,1,15.41
+STU000490,Female,22,Tier 3,78.02,CBSE,79.07,State,Science,74.11,Engineering,0.0,,2,1,0,5.4,8.6,70.7,8.6,0,1,7,3,0,0.0
+STU000491,Male,22,Tier 3,58.86,State,49.02,State,Arts,45.0,Business,69.33,Marketing & Finance,0,2,2,4.1,4.0,49.6,4.3,33,0,3,0,1,8.35
+STU000492,Female,20,Tier 2,96.06,State,100.0,State,Commerce,100.0,Engineering,0.0,,0,2,4,8.0,10.0,68.4,9.6,17,5,5,0,1,15.96
+STU000493,Male,24,Tier 2,65.38,State,63.91,CBSE,Science,67.12,Arts,0.0,,1,1,2,7.0,9.8,45.7,10.0,7,1,3,0,0,0.0
+STU000494,Male,21,Tier 1,68.06,State,81.07,State,Commerce,69.52,Business,63.86,Marketing & HR,2,6,1,3.0,3.1,64.5,4.4,34,3,4,1,1,13.68
+STU000495,Male,22,Tier 3,77.75,State,72.36,State,Science,71.67,Engineering,0.0,,1,4,2,2.9,3.6,37.7,4.6,35,1,0,0,0,0.0
+STU000496,Male,21,Tier 2,67.45,CBSE,56.17,ICSE,Science,50.26,Business,69.65,Finance & HR,4,4,0,8.2,9.2,56.5,9.0,28,0,4,0,1,11.52
+STU000497,Female,23,Tier 1,62.05,State,72.85,State,Commerce,78.09,Engineering,0.0,,2,1,0,5.4,4.1,21.5,4.2,0,1,2,0,0,0.0
+STU000498,Male,20,Tier 1,72.84,State,80.29,ICSE,Science,76.15,Business,57.12,Marketing & Finance,3,4,1,4.3,4.9,77.6,3.4,0,4,0,0,1,13.83
+STU000499,Female,24,Tier 1,63.02,CBSE,72.81,State,Science,87.31,Engineering,0.0,,5,3,1,5.8,6.4,72.5,6.0,0,2,3,1,1,16.06
+STU000500,Other,22,Tier 1,50.88,State,54.74,State,Science,45.0,Engineering,72.24,Marketing & Finance,2,4,1,5.9,5.3,29.3,6.0,7,0,1,3,0,0.0
